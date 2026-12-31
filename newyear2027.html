@@ -1,1 +1,412 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101014">
+<meta property="og:title" content="A Special Gift for You | CleanKCars 2027">
+<meta property="og:description" content="Thank you for being part of our journey.">
+<title>Happy New Year 2027 | CleanKCars</title>
+
+<style>
+:root{
+ --bg:#0b0b0e;
+ --panel:#17171c;
+ --red:#a91f2b;
+ --red2:#e13a43;
+ --gold:#d9b477;
+ --white:#f7f5f1;
+ --muted:#aaa7a7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ background:radial-gradient(ellipse at 50% 0%,#292027,#101014 48%,#08080a);
+ color:var(--white);
+ font-family:Arial,Helvetica,sans-serif;
+ overflow-x:hidden;
+}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font-family:inherit}
+#fireworks{
+ position:fixed;inset:0;width:100%;height:100%;
+ pointer-events:none;z-index:30
+}
+header{
+ position:fixed;top:0;left:0;width:100%;z-index:20;
+ display:flex;align-items:center;justify-content:space-between;
+ padding:12px 6%;
+ background:#0a0a0bd9;backdrop-filter:blur(14px);
+ border-bottom:1px solid #ffffff12
+}
+.logo{width:125px;height:48px;object-fit:contain;object-position:left center}
+.language{
+ color:white;background:#202026;border:1px solid #51434a;
+ padding:10px 14px;border-radius:30px;font-size:11px;
+ cursor:pointer;letter-spacing:1px
+}
+section{max-width:680px;margin:auto;padding:110px 25px 65px;text-align:center}
+.hero{
+ min-height:100svh;display:flex;flex-direction:column;
+ justify-content:center;align-items:center
+}
+.hero-logo{width:min(230px,65vw);height:auto;object-fit:contain;margin-bottom:30px}
+.eyebrow{font-size:10px;letter-spacing:4px;color:var(--gold);margin-bottom:22px}
+h1{font-size:clamp(47px,12vw,82px);font-weight:900;line-height:.94;letter-spacing:-4px}
+h1 span{color:var(--red2)}
+.year{
+ font-size:clamp(75px,18vw,115px);font-weight:900;
+ color:var(--gold);letter-spacing:-5px;margin:12px 0
+}
+.subtitle{font-size:11px;letter-spacing:3px;color:#aaa}
+.divider{
+ height:1px;width:100%;margin:35px 0;
+ background:linear-gradient(90deg,transparent,var(--red),var(--gold),transparent)
+}
+.hero-intro{font-size:15px;line-height:1.8;color:#d2ced0}
+.scroll-hint{
+ margin-top:65px;font-size:10px;letter-spacing:3px;color:var(--gold);
+ animation:float 1.8s infinite
+}
+@keyframes float{50%{transform:translateY(8px)}}
+.message{padding-top:60px}
+.message p{
+ color:#d5d1d0;font-size:16px;line-height:1.95;
+ margin-bottom:42px
+}
+.message .highlight{color:var(--gold);font-size:18px}
+.message .scripture{
+ border-left:2px solid var(--red);
+ padding:18px 18px;text-align:left;
+ background:#ffffff06;border-radius:0 12px 12px 0;
+ font-style:italic
+}
+.message .scripture strong{
+ display:block;color:var(--gold);font-size:11px;
+ letter-spacing:2px;margin-top:12px;font-style:normal
+}
+.message .signature{color:var(--gold);font-weight:bold}
+.reveal{
+ opacity:.05;transform:translateY(22px);
+ transition:opacity .9s ease,transform .9s ease
+}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.stage{display:none;padding:65px 22px;text-align:center}
+.stage.active{display:block;animation:appear .85s ease}
+@keyframes appear{
+ from{opacity:0;transform:translateY(25px)}
+ to{opacity:1;transform:translateY(0)}
+}
+h2{font-size:clamp(26px,7vw,35px);line-height:1.25}
+.description{font-size:14px;line-height:1.8;color:var(--muted);margin-top:16px}
+.button{
+ display:inline-block;margin-top:28px;padding:16px 27px;
+ border:0;border-radius:40px;
+ background:linear-gradient(120deg,#d9b477,#f0d9a8);
+ color:#17110b;font-size:11px;font-weight:900;
+ letter-spacing:1.7px;cursor:pointer;
+ box-shadow:0 0 28px #d9b4772b;
+ text-decoration:none;transition:transform .2s
+}
+.button:active{transform:scale(.96)}
+.gift-wrap{margin:35px auto 0;max-width:300px}
+.gift{
+ border:0;background:none;color:white;cursor:pointer;
+ font-size:100px;display:block;margin:auto;
+ filter:drop-shadow(0 0 20px #d9b47755);
+ transition:transform .15s;
+ touch-action:manipulation
+}
+.gift.shake{animation:shake .28s}
+@keyframes shake{
+ 0%,100%{transform:rotate(0) scale(1)}
+ 20%{transform:rotate(-10deg) scale(1.06)}
+ 50%{transform:rotate(10deg) scale(1.1)}
+ 80%{transform:rotate(-7deg)}
+}
+.progress-area{margin:25px auto;max-width:260px}
+.progress-label{font-size:11px;color:var(--gold);letter-spacing:2px}
+.progress-track{
+ height:7px;background:#333039;border-radius:20px;
+ overflow:hidden;margin-top:12px
+}
+.progress-fill{
+ width:0;height:100%;background:linear-gradient(90deg,var(--red),var(--gold));
+ transition:width .2s
+}
+.progress-help{font-size:11px;color:#999;margin-top:12px;line-height:1.6}
+.socials{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
+.social{
+ display:block;text-decoration:none;color:#f4f0ed;
+ padding:15px 8px;border:1px solid #40383b;
+ border-radius:12px;font-size:11px;letter-spacing:1px;
+ transition:.2s
+}
+.social:hover{border-color:var(--red2);background:#a91f2b20}
+.discount-card{
+ margin-top:30px;padding:35px 17px;
+ border:1px solid #a91f2b;border-radius:20px;
+ background:radial-gradient(ellipse at top,#352025,#151419 70%);
+ box-shadow:0 0 55px #a91f2b25
+}
+.discount{font-size:clamp(75px,19vw,105px);font-weight:900;color:var(--gold);letter-spacing:-5px}
+.discount-card h2{font-size:23px}
+.coupon-note{font-size:12px;line-height:1.8;color:#c4bfc0;margin-top:20px}
+.review{border-color:#a78b5b;background:#201b19}
+footer{
+ text-align:center;padding:40px 15px;
+ color:#777;font-size:9px;letter-spacing:3px
+}
+#toast{font-size:12px;color:var(--gold);min-height:20px;margin-top:12px}
+@media(max-width:400px){
+ header{padding:10px 4%}
+ .logo{width:108px}
+ section{padding-left:20px;padding-right:20px}
+ .message p{font-size:15px}
+}
+</style>
+</head>
+
+<body>
+<canvas id="fireworks"></canvas>
+
+<header>
+ <img class="logo" src="images/cleankcars-logo.png" alt="CleanKCars logo">
+ <button class="language" id="language" type="button">EN / PT</button>
+</header>
+
+<section class="hero">
+ <img class="hero-logo" src="images/cleankcars-logo.png" alt="CleanKCars">
+ <div class="eyebrow" data-en="A SPECIAL MESSAGE FOR YOU" data-pt="UMA MENSAGEM ESPECIAL PARA VOCÊ">A SPECIAL MESSAGE FOR YOU</div>
+ <h1>HAPPY<br><span>NEW YEAR</span></h1>
+ <div class="year">2027</div>
+ <div class="subtitle" data-en="A NEW CHAPTER BEGINS" data-pt="UM NOVO CAPÍTULO COMEÇA">A NEW CHAPTER BEGINS</div>
+ <div class="divider"></div>
+ <p class="hero-intro" data-en="Before the year begins, there's something I want you to know." data-pt="Antes que o ano comece, existe algo que quero que você saiba.">Before the year begins, there's something I want you to know.</p>
+ <div class="scroll-hint" data-en="SCROLL TO DISCOVER ↓" data-pt="DESLIZE PARA DESCOBRIR ↓">SCROLL TO DISCOVER ↓</div>
+</section>
+
+<section class="message" id="letter">
+ <p class="reveal" data-en="As 2026 comes to an end, I want to take a moment to say something that comes straight from my heart." data-pt="Enquanto 2026 chega ao fim, quero tirar um momento para dizer algo que vem diretamente do meu coração."></p>
+
+ <p class="reveal" data-en="Thank you for choosing CleanKCars and, most importantly, for being part of my journey this year." data-pt="Obrigado por escolher a CleanKCars e, principalmente, por fazer parte da minha jornada neste ano."></p>
+
+ <p class="reveal" data-en="Every time you trusted me with your vehicle, supported my work, or recommended my services, you helped me grow. What may seem like a small gesture to you means so much to me." data-pt="Cada vez que você confiou seu veículo a mim, apoiou meu trabalho ou recomendou meus serviços, você me ajudou a crescer. O que pode parecer um pequeno gesto para você significa muito para mim."></p>
+
+ <p class="reveal highlight" data-en="Having you by my side, watching this business grow and evolve, is a privilege I will never take for granted." data-pt="Ter você ao meu lado, acompanhando o crescimento e a evolução deste negócio, é um privilégio que jamais deixarei de valorizar."></p>
+
+ <p class="reveal" data-en="You're not just a customer. You're part of the people who make this journey meaningful. And I hope that, with time, CleanKCars feels a little more like family." data-pt="Você não é apenas um cliente. Faz parte das pessoas que tornam essa jornada especial. E espero que, com o tempo, a CleanKCars seja um pouquinho como uma família para você."></p>
+
+ <p class="reveal" data-en="May your new year be filled with health, peace, unforgettable moments, new achievements and blessings for you and everyone you love." data-pt="Que seu novo ano seja repleto de saúde, paz, momentos inesquecíveis, novas conquistas e bênçãos para você e todos que ama."></p>
+
+ <p class="reveal highlight" data-en="Thank you for being part of my 2026. I can't wait to see what we'll accomplish together in 2027." data-pt="Obrigado por fazer parte do meu 2026. Mal posso esperar para ver o que vamos conquistar juntos em 2027."></p>
+
+ <p class="reveal scripture" data-en="Greater love hath no man than this, that a man lay down his life for his friends.<strong>JOHN 15:13</strong>" data-pt="Ninguém tem maior amor do que este: de dar alguém a sua vida pelos seus amigos.<strong>JOÃO 15:13</strong>"></p>
+
+ <p class="reveal signature" data-en="With gratitude,<br>CleanKCars" data-pt="Com gratidão,<br>CleanKCars"></p>
+</section>
+
+<section class="stage" id="surprise">
+ <div class="divider"></div>
+ <div class="eyebrow" data-en="BEFORE YOU GO..." data-pt="ANTES DE IR...">BEFORE YOU GO...</div>
+ <h2 data-en="We have a surprise for you!" data-pt="Temos uma surpresa para você!">We have a surprise for you!</h2>
+ <p class="description" data-en="Because your support deserves something special." data-pt="Porque seu apoio merece algo especial.">Because your support deserves something special.</p>
+ <button class="button" id="surpriseBtn" data-en="SHOW ME THE SURPRISE" data-pt="QUERO VER A SURPRESA">SHOW ME THE SURPRISE</button>
+</section>
+
+<section class="stage" id="giftStage">
+ <div class="eyebrow" data-en="YOUR GIFT IS WAITING" data-pt="SEU PRESENTE ESTÁ ESPERANDO">YOUR GIFT IS WAITING</div>
+ <h2 data-en="Let's unwrap something special!" data-pt="Vamos abrir algo especial!">Let's unwrap something special!</h2>
+ <p class="description" data-en="Tap the gift 10 times quickly to reveal your surprise." data-pt="Toque no presente 10 vezes rapidamente para revelar sua surpresa.">Tap the gift 10 times quickly to reveal your surprise.</p>
+
+ <div class="gift-wrap">
+  <button class="gift" id="giftButton" aria-label="Tap the gift to open">🎁</button>
+  <div class="progress-area">
+   <div class="progress-label"><span id="count">0</span> / 10</div>
+   <div class="progress-track"><div class="progress-fill" id="progress"></div></div>
+   <p class="progress-help" id="giftHelp">Keep tapping! Don't stop now!</p>
+   <div id="toast"></div>
+  </div>
+ </div>
+</section>
+
+<section class="stage" id="reward">
+ <div class="eyebrow" data-en="A GIFT FROM CLEANKCARS" data-pt="UM PRESENTE DA CLEANKCARS">A GIFT FROM CLEANKCARS</div>
+ <h2 data-en="YOU'VE WON!" data-pt="VOCÊ GANHOU!">YOU'VE WON!</h2>
+ <div class="discount-card">
+  <div class="eyebrow" data-en="YOUR EXCLUSIVE REWARD" data-pt="SUA RECOMPENSA EXCLUSIVA">YOUR EXCLUSIVE REWARD</div>
+  <div class="discount">15%</div>
+  <h2 data-en="OFF ANY SERVICE" data-pt="DE DESCONTO EM QUALQUER SERVIÇO">OFF ANY SERVICE</h2>
+  <div class="divider"></div>
+  <p class="coupon-note" data-en="A little thank-you for being part of our journey. Enjoy 15% off any CleanKCars service!" data-pt="Um pequeno agradecimento por fazer parte da nossa jornada. Aproveite 15% de desconto em qualquer serviço da CleanKCars!">A little thank-you for being part of our journey. Enjoy 15% off any CleanKCars service!</p>
+  <p class="coupon-note" data-en="Mention this gift when booking your service." data-pt="Mencione este presente ao agendar seu serviço.">Mention this gift when booking your service.</p>
+ </div>
+ <p class="description" data-en="Thank you for trusting CleanKCars. Here's to a brighter year together!" data-pt="Obrigado por confiar na CleanKCars. Que tenhamos um ano ainda mais brilhante juntos!">Thank you for trusting CleanKCars.</p>
+ <a class="button" href="https://cleankcar.github.io/cleankcars/" data-en="BOOK YOUR NEXT DETAIL ↗" data-pt="AGENDE SUA PRÓXIMA LIMPEZA ↗">BOOK YOUR NEXT DETAIL ↗</a>
+</section>
+
+<section class="stage" id="connect">
+ <div class="divider"></div>
+ <div class="eyebrow" data-en="LET'S STAY CONNECTED" data-pt="VAMOS CONTINUAR CONECTADOS">LET'S STAY CONNECTED</div>
+ <h2>CLEAN<span style="color:var(--red2)">K</span>CARS</h2>
+ <p class="description" data-en="Follow our journey. There's so much more ahead!" data-pt="Acompanhe nossa jornada. Ainda temos muito pela frente!">Follow our journey. There's so much more ahead!</p>
+
+ <div class="socials">
+  <a class="social" href="https://www.instagram.com/cleankcars/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
+  <!-- Replace # with your real TikTok profile -->
+  <a class="social" href="#" target="_blank" rel="noopener">TIKTOK ↗</a>
+  <!-- Replace # with your real Facebook page -->
+  <a class="social" href="#" target="_blank" rel="noopener">FACEBOOK ↗</a>
+  <!-- Replace # with your real YouTube channel -->
+  <a class="social" href="#" target="_blank" rel="noopener">YOUTUBE ↗</a>
+  <a class="social" style="grid-column:1/-1" href="https://cleankcar.github.io/cleankcars/" target="_blank" rel="noopener">MAIN WEBSITE ↗</a>
+  <!-- Replace the URL below with your Google review link -->
+  <a class="social review" style="grid-column:1/-1" href="YOUR_GOOGLE_REVIEW_LINK" target="_blank" rel="noopener">★ RATE YOUR EXPERIENCE ON GOOGLE ↗</a>
+ </div>
+ <p class="description" data-en="Your feedback helps my small business grow. Thank you!" data-pt="Sua avaliação ajuda meu pequeno negócio a crescer. Muito obrigado!">Your feedback helps my small business grow. Thank you!</p>
+</section>
+
+<footer>CLEAN K CARS · THANK YOU FOR 2026 · HELLO 2027</footer>
+
+<script>
+/* LANGUAGE */
+let language='en';
+const langButton=document.getElementById('language');
+
+function translatePage(){
+ document.documentElement.lang=language;
+ document.querySelectorAll('[data-en]').forEach(el=>{
+  el.innerHTML=el.getAttribute('data-'+language);
+ });
+ langButton.textContent=language==='en'?'EN / PT':'PT / EN';
+ updateGiftText();
+}
+langButton.addEventListener('click',()=>{
+ language=language==='en'?'pt':'en';
+ translatePage();
+});
+
+/* SCROLL REVEAL */
+const revealItems=document.querySelectorAll('.reveal');
+const revealObserver=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting)entry.target.classList.add('visible');
+  if(entry.isIntersecting && entry.target===revealItems[revealItems.length-1]){
+   document.getElementById('surprise').classList.add('active');
+  }
+ });
+},{threshold:.35});
+revealItems.forEach(el=>{
+ el.innerHTML=el.getAttribute('data-en');
+ revealObserver.observe(el);
+});
+
+/* STAGES */
+function showStage(id){
+ const el=document.getElementById(id);
+ el.classList.add('active');
+ setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'center'}),80);
+}
+document.getElementById('surpriseBtn').addEventListener('click',()=>{
+ fireworks(9);
+ showStage('giftStage');
+});
+
+/* GIFT: 10 QUICK TAPS */
+let taps=0;
+let resetTimer=null;
+const gift=document.getElementById('giftButton');
+const count=document.getElementById('count');
+const progress=document.getElementById('progress');
+const giftHelp=document.getElementById('giftHelp');
+
+function updateGiftText(){
+ giftHelp.textContent=language==='en'
+ ?'Tap quickly! The gift is almost open!'
+ :'Toque rápido! O presente está quase abrindo!';
+}
+function resetGift(){
+ taps=0;
+ count.textContent='0';
+ progress.style.width='0%';
+ gift.style.transform='';
+ document.getElementById('toast').textContent=
+ language==='en'?'Keep tapping quickly!':'Continue tocando rapidamente!';
+}
+gift.addEventListener('click',()=>{
+ clearTimeout(resetTimer);
+ taps++;
+ count.textContent=taps;
+ progress.style.width=(taps*10)+'%';
+ gift.classList.remove('shake');
+ void gift.offsetWidth;
+ gift.classList.add('shake');
+ gift.style.transform='scale('+(1+taps*.025)+')';
+ if(taps<10){
+  document.getElementById('toast').textContent=
+  language==='en'?'Almost there...':'Está quase...';
+  resetTimer=setTimeout(resetGift,1800);
+ }else{
+  clearTimeout(resetTimer);
+  gift.textContent='✨';
+  fireworks(18);
+  setTimeout(()=>{
+   showStage('reward');
+   showStage('connect');
+   fireworks(12);
+  },700);
+ }
+});
+
+/* FIREWORKS */
+const canvas=document.getElementById('fireworks');
+const ctx=canvas.getContext('2d');
+let particles=[];
+function resize(){
+ canvas.width=innerWidth*devicePixelRatio;
+ canvas.height=innerHeight*devicePixelRatio;
+ ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+}
+resize();
+window.addEventListener('resize',resize);
+
+function fireworks(amount=7){
+ const colors=['#d9b477','#a91f2b','#ffffff','#e13a43','#f1d5a0'];
+ for(let j=0;j<amount;j++){
+  const x=innerWidth*(.12+Math.random()*.76);
+  const y=innerHeight*(.12+Math.random()*.55);
+  for(let i=0;i<65;i++){
+   const angle=Math.random()*Math.PI*2;
+   const speed=1.5+Math.random()*5;
+   particles.push({
+    x,y,
+    vx:Math.cos(angle)*speed,
+    vy:Math.sin(angle)*speed,
+    life:1,
+    color:colors[Math.floor(Math.random()*colors.length)],
+    size:1+Math.random()*2
+   });
+  }
+ }
+}
+function animate(){
+ ctx.clearRect(0,0,innerWidth,innerHeight);
+ particles=particles.filter(p=>p.life>0);
+ particles.forEach(p=>{
+  p.x+=p.vx;p.y+=p.vy;
+  p.vy+=.025;p.vx*=.99;p.life-=.012;
+  ctx.globalAlpha=Math.max(0,p.life);
+  ctx.fillStyle=p.color;
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
+  ctx.fill();
+ });
+ ctx.globalAlpha=1;
+ requestAnimationFrame(animate);
+}
+animate();
+</script>
+</body>
+</html>
+
