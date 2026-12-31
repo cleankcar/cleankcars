@@ -10,40 +10,23 @@
 <title>A Special New Year Surprise for You! | CleanKCars</title>
 
 <!-- FAVICON -->
-<link rel="icon" type="image/png"
-href="https://cleankcar.github.io/cleankcars/images/cleankcarslogo.png">
-<link rel="apple-touch-icon"
-href="https://cleankcar.github.io/cleankcars/images/cleankcarslogo.png">
+<link rel="icon" type="image/png" href="images/cleankcarslogo.png">
+<link rel="apple-touch-icon" href="images/cleankcarslogo.png">
 
 <!-- WHATSAPP / FACEBOOK PREVIEW -->
 <meta property="og:type" content="website">
-
-<meta property="og:title"
-content="A Special New Year Surprise for You! | CleanKCars">
-
-<meta property="og:description"
-content="Thank you for being part of our 2026. Your special gift is waiting!">
-
-<meta property="og:url"
-content="https://cleankcar.github.io/cleankcars/newyear2027.html">
-
-<meta property="og:image"
-content="https://cleankcar.github.io/cleankcars/images/share-preview.png">
-
+<meta property="og:title" content="A Special New Year Surprise for You! | CleanKCars">
+<meta property="og:description" content="Thank you for being part of our 2026. Your special gift is waiting!">
+<meta property="og:url" content="https://cleankcar.github.io/cleankcars/newyear2027.html">
+<meta property="og:image" content="https://cleankcar.github.io/cleankcars/images/share-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
-<!-- WHATSAPP / TWITTER LARGE PREVIEW -->
+<!-- TWITTER / LARGE PREVIEW -->
 <meta name="twitter:card" content="summary_large_image">
-
-<meta name="twitter:title"
-content="A Special New Year Surprise for You! | CleanKCars">
-
-<meta name="twitter:description"
-content="Thank you for being part of our 2026. Your special gift is waiting!">
-
-<meta name="twitter:image"
-content="https://cleankcar.github.io/cleankcars/images/share-preview.png">
+<meta name="twitter:title" content="A Special New Year Surprise for You! | CleanKCars">
+<meta name="twitter:description" content="Thank you for being part of our 2026. Your special gift is waiting!">
+<meta name="twitter:image" content="https://cleankcar.github.io/cleankcars/images/share-preview.png">
 
 <style>
 :root{
@@ -71,153 +54,284 @@ button,a{-webkit-tap-highlight-color:transparent}
 button{font-family:inherit}
 
 #fireworks{
- position:fixed;inset:0;width:100%;height:100%;
- pointer-events:none;z-index:50
+ position:fixed;
+ inset:0;
+ width:100%;
+ height:100%;
+ pointer-events:none;
+ z-index:50;
 }
-#sparkles{position:fixed;inset:0;pointer-events:none;z-index:1}
+#sparkles{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:1;
+}
 .spark{
- position:absolute;width:2px;height:2px;border-radius:50%;
- background:var(--gold);box-shadow:0 0 10px var(--gold);
- animation:twinkle 3s infinite ease-in-out
+ position:absolute;
+ width:2px;
+ height:2px;
+ border-radius:50%;
+ background:var(--gold);
+ box-shadow:0 0 7px var(--gold);
+ animation:twinkle 3s infinite ease-in-out;
 }
 @keyframes twinkle{
  0%,100%{opacity:.1;transform:scale(.5)}
- 50%{opacity:.9;transform:scale(1.7)}
+ 50%{opacity:.7;transform:scale(1.5)}
 }
+
 header{
- position:fixed;top:0;left:0;width:100%;z-index:40;
- display:flex;justify-content:space-between;align-items:center;
+ position:fixed;
+ top:0;
+ left:0;
+ width:100%;
+ z-index:40;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
  padding:11px 6%;
- background:#09090be8;backdrop-filter:blur(18px);
- border-bottom:1px solid #ffffff12
+ background:#09090be8;
+ backdrop-filter:blur(18px);
+ border-bottom:1px solid #ffffff12;
 }
-.logo{width:125px;height:48px;object-fit:contain;object-position:left center}
+.logo{
+ width:125px;
+ height:48px;
+ object-fit:contain;
+ object-position:left center;
+}
 .header-actions{display:flex;align-items:center;gap:9px}
 .language{
- color:white;background:#201b20;border:1px solid #65414a;
- padding:10px 13px;border-radius:30px;font-size:10px;
- letter-spacing:1px;cursor:pointer
+ color:white;
+ background:#201b20;
+ border:1px solid #65414a;
+ padding:10px 13px;
+ border-radius:30px;
+ font-size:10px;
+ letter-spacing:1px;
+ cursor:pointer;
 }
+
 section{
- max-width:700px;margin:auto;padding:110px 25px 65px;
- text-align:center;position:relative;z-index:2
+ max-width:700px;
+ margin:auto;
+ padding:110px 25px 65px;
+ text-align:center;
+ position:relative;
+ z-index:2;
 }
 .hero{
- min-height:100svh;display:flex;flex-direction:column;
- align-items:center;justify-content:center
+ min-height:100svh;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
 }
 .hero-logo{
- width:min(250px,65vw);max-height:190px;
- object-fit:contain;margin-bottom:28px;
- filter:drop-shadow(0 0 25px #b51f2d30)
+ width:min(250px,65vw);
+ max-height:190px;
+ object-fit:contain;
+ margin-bottom:28px;
+ filter:drop-shadow(0 0 25px #b51f2d30);
 }
 .eyebrow{
- color:var(--gold);font-size:10px;letter-spacing:4px;
- margin-bottom:22px
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:4px;
+ margin-bottom:22px;
 }
 h1{
  font-size:clamp(46px,12vw,83px);
- line-height:.93;letter-spacing:-4px;font-weight:900
+ line-height:.93;
+ letter-spacing:-4px;
+ font-weight:900;
 }
 h1 span{color:var(--red2)}
 .year{
- font-size:clamp(85px,20vw,125px);font-weight:900;
- letter-spacing:-6px;color:var(--gold);
- text-shadow:0 0 45px #d9b47730;margin:10px 0
+ font-size:clamp(85px,20vw,125px);
+ font-weight:900;
+ letter-spacing:-6px;
+ color:var(--gold);
+ text-shadow:0 0 45px #d9b47730;
+ margin:10px 0;
 }
-.subtitle{font-size:10px;letter-spacing:4px;color:#aaa}
+.subtitle{
+ font-size:10px;
+ letter-spacing:4px;
+ color:#aaa;
+}
 .divider{
- height:1px;width:100%;margin:35px 0;
- background:linear-gradient(90deg,transparent,var(--red),var(--gold),transparent)
+ height:1px;
+ width:100%;
+ margin:35px 0;
+ background:linear-gradient(90deg,transparent,var(--red),var(--gold),transparent);
 }
-.hero-intro{font-size:14px;line-height:1.9;color:#d1cbcb}
+.hero-intro{
+ font-size:14px;
+ line-height:1.9;
+ color:#d1cbcb;
+}
 .scroll-hint{
- color:var(--gold);font-size:10px;letter-spacing:3px;
- margin-top:65px;animation:float 1.8s infinite
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:3px;
+ margin-top:65px;
+ animation:float 1.8s infinite;
 }
 @keyframes float{50%{transform:translateY(9px)}}
+
 .message{padding-top:55px}
 .message p{
- color:#d6d1d0;font-size:16px;line-height:2;
- margin-bottom:43px
+ color:#d6d1d0;
+ font-size:16px;
+ line-height:2;
+ margin-bottom:43px;
 }
-.message .highlight{color:var(--gold);font-size:18px}
+.message .highlight{
+ color:var(--gold);
+ font-size:18px;
+}
 .message .scripture{
- padding:22px;text-align:left;font-style:italic;
+ padding:22px;
+ text-align:left;
+ font-style:italic;
  border-left:2px solid var(--red2);
  background:linear-gradient(110deg,#b51f2d12,#ffffff04);
- border-radius:0 12px 12px 0
+ border-radius:0 12px 12px 0;
 }
 .message .scripture strong{
- display:block;color:var(--gold);font-size:11px;
- letter-spacing:2px;margin-top:15px;font-style:normal
+ display:block;
+ color:var(--gold);
+ font-size:11px;
+ letter-spacing:2px;
+ margin-top:15px;
+ font-style:normal;
 }
-.message .signature{color:var(--gold);font-weight:bold}
+.message .signature{
+ color:var(--gold);
+ font-weight:bold;
+}
 .reveal{
- opacity:0;transform:translateY(30px);
- transition:opacity 1s ease,transform 1s ease
+ opacity:0;
+ transform:translateY(30px);
+ transition:opacity 1s ease,transform 1s ease;
 }
-.reveal.visible{opacity:1;transform:translateY(0)}
-.stage{display:none;padding:75px 22px;text-align:center}
-.stage.active{display:block;animation:appear 1s ease}
+.reveal.visible{
+ opacity:1;
+ transform:translateY(0);
+}
+
+.stage{
+ display:none;
+ padding:75px 22px;
+ text-align:center;
+}
+.stage.active{
+ display:block;
+ animation:appear 1s ease;
+}
 @keyframes appear{
  from{opacity:0;transform:translateY(25px)}
  to{opacity:1;transform:translateY(0)}
 }
-h2{font-size:clamp(27px,7vw,39px);line-height:1.25;letter-spacing:-1px}
+h2{
+ font-size:clamp(27px,7vw,39px);
+ line-height:1.25;
+ letter-spacing:-1px;
+}
 .description{
- font-size:14px;line-height:1.9;color:var(--muted);margin-top:17px
+ font-size:14px;
+ line-height:1.9;
+ color:var(--muted);
+ margin-top:17px;
 }
 .button{
- display:inline-block;margin-top:30px;padding:17px 28px;
- border:1px solid #f1d9a7;border-radius:50px;
+ display:inline-block;
+ margin-top:30px;
+ padding:17px 28px;
+ border:1px solid #f1d9a7;
+ border-radius:50px;
  background:linear-gradient(120deg,#d9b477,#f3dcae);
- color:#17110b;font-size:10px;font-weight:900;
- letter-spacing:1.7px;cursor:pointer;text-decoration:none;
+ color:#17110b;
+ font-size:10px;
+ font-weight:900;
+ letter-spacing:1.7px;
+ cursor:pointer;
+ text-decoration:none;
  box-shadow:0 0 25px #d9b47730,0 0 55px #d9b47710;
- transition:transform .2s,box-shadow .2s
+ transition:transform .2s,box-shadow .2s;
 }
-.button:hover{transform:translateY(-3px);box-shadow:0 0 35px #d9b47765}
+.button:hover{
+ transform:translateY(-3px);
+ box-shadow:0 0 35px #d9b47765;
+}
 .button:active{transform:scale(.96)}
 
-/* REALISTIC CSS GIFT */
+/* GIFT BOX */
 .gift-area{margin:55px auto 10px}
 .gift-button{
- position:relative;width:270px;height:255px;
- margin:auto;display:block;border:0;background:none;
- cursor:pointer;touch-action:manipulation;
+ position:relative;
+ width:270px;
+ height:255px;
+ margin:auto;
+ display:block;
+ border:0;
+ background:none;
+ cursor:pointer;
+ touch-action:manipulation;
  perspective:800px;
 }
 .gift-shadow{
- position:absolute;bottom:4px;left:28px;width:215px;height:23px;
- border-radius:50%;background:#000a;filter:blur(10px)
+ position:absolute;
+ bottom:4px;
+ left:28px;
+ width:215px;
+ height:23px;
+ border-radius:50%;
+ background:#000a;
+ filter:blur(10px);
 }
 .gift-box{
- position:absolute;width:190px;height:130px;
- left:40px;bottom:26px;
- background:
- linear-gradient(105deg,#303035 0%,#18181c 18%,#08080a 48%,#202025 85%,#09090b 100%);
- border:1px solid #50484b;border-radius:4px;
+ position:absolute;
+ width:190px;
+ height:130px;
+ left:40px;
+ bottom:26px;
+ background:linear-gradient(105deg,#303035 0%,#18181c 18%,#08080a 48%,#202025 85%,#09090b 100%);
+ border:1px solid #50484b;
+ border-radius:4px;
  box-shadow:0 18px 35px #000b,inset 0 2px 10px #ffffff1c;
- overflow:hidden
+ overflow:hidden;
 }
 .gift-box:before{
- content:"";position:absolute;inset:0;
+ content:"";
+ position:absolute;
+ inset:0;
  background:linear-gradient(115deg,transparent 25%,#ffffff0c 48%,transparent 65%);
 }
 .gift-box:after{
- content:"";position:absolute;bottom:0;left:0;right:0;height:2px;
- background:linear-gradient(90deg,transparent,#d9b47765,transparent)
+ content:"";
+ position:absolute;
+ bottom:0;
+ left:0;
+ right:0;
+ height:2px;
+ background:linear-gradient(90deg,transparent,#d9b47765,transparent);
 }
 .gift-lid{
- position:absolute;width:210px;height:47px;
- left:30px;bottom:148px;
+ position:absolute;
+ width:210px;
+ height:47px;
+ left:30px;
+ bottom:148px;
  background:linear-gradient(110deg,#303035,#141418 40%,#29292d 75%,#09090b);
- border:1px solid #625456;border-radius:5px;
+ border:1px solid #625456;
+ border-radius:5px;
  box-shadow:0 10px 18px #000b,inset 0 2px 7px #ffffff22;
  transform-origin:15% 100%;
  transition:transform .85s cubic-bezier(.2,.8,.2,1);
- z-index:4
+ z-index:4;
 }
 .ribbon{
  position:absolute;
@@ -228,25 +342,38 @@ h2{font-size:clamp(27px,7vw,39px);line-height:1.25;letter-spacing:-1px}
 .box-ribbon-h{height:24px;width:190px;left:0;top:53px}
 .lid-ribbon{width:30px;height:47px;left:90px;top:0}
 .gift-bow{
- position:absolute;left:90px;bottom:187px;
- width:90px;height:58px;z-index:6;
+ position:absolute;
+ left:90px;
+ bottom:187px;
+ width:90px;
+ height:58px;
+ z-index:6;
  transition:transform .7s,opacity .5s;
- filter:drop-shadow(0 5px 4px #0009)
+ filter:drop-shadow(0 5px 4px #0009);
 }
 .bow-loop{
- position:absolute;width:48px;height:35px;
+ position:absolute;
+ width:48px;
+ height:35px;
  border:11px solid #a81323;
- border-top-color:#f04450;border-right-color:#d52a3a;
+ border-top-color:#f04450;
+ border-right-color:#d52a3a;
  border-radius:80% 80% 25% 80%;
- box-shadow:inset 0 0 7px #ff8990,0 0 10px #ed354555
+ box-shadow:inset 0 0 7px #ff8990,0 0 10px #ed354555;
 }
 .bow-loop.left{left:0;top:10px;transform:rotate(30deg)}
 .bow-loop.right{right:0;top:10px;transform:scaleX(-1) rotate(30deg)}
 .bow-center{
- position:absolute;left:35px;top:23px;width:21px;height:19px;
+ position:absolute;
+ left:35px;
+ top:23px;
+ width:21px;
+ height:19px;
  background:linear-gradient(135deg,#f04450,#8b0b18);
- border:1px solid #ff858a;border-radius:5px;z-index:2;
- box-shadow:0 0 12px #ed3545
+ border:1px solid #ff858a;
+ border-radius:5px;
+ z-index:2;
+ box-shadow:0 0 12px #ed3545;
 }
 .gift-button.shake{animation:giftShake .3s ease}
 @keyframes giftShake{
@@ -260,7 +387,7 @@ h2{font-size:clamp(27px,7vw,39px);line-height:1.25;letter-spacing:-1px}
 }
 .gift-button.open .gift-bow{
  transform:translate(28px,-90px) rotate(35deg) scale(.5);
- opacity:0
+ opacity:0;
 }
 .gift-button.open .gift-box{
  box-shadow:0 0 40px #d9b47780,0 0 85px #b51f2d55;
@@ -268,56 +395,123 @@ h2{font-size:clamp(27px,7vw,39px);line-height:1.25;letter-spacing:-1px}
 .gift-button.open .gift-box:before{
  background:linear-gradient(0deg,#d9b47755,transparent 80%);
 }
+
 .progress-area{max-width:260px;margin:25px auto}
-.progress-label{color:var(--gold);font-size:12px;letter-spacing:3px}
+.progress-label{
+ color:var(--gold);
+ font-size:12px;
+ letter-spacing:3px;
+}
 .progress-track{
- height:8px;background:#343038;border-radius:30px;
- overflow:hidden;margin-top:13px
+ height:8px;
+ background:#343038;
+ border-radius:30px;
+ overflow:hidden;
+ margin-top:13px;
 }
 .progress-fill{
- width:0;height:100%;
+ width:0;
+ height:100%;
  background:linear-gradient(90deg,#9c1422,#e13a43,#d9b477);
- transition:width .18s
+ transition:width .18s;
 }
-.progress-help{font-size:11px;color:#aaa;margin-top:13px;line-height:1.7}
-#toast{font-size:11px;color:var(--gold);min-height:20px;margin-top:10px}
+.progress-help{
+ font-size:11px;
+ color:#aaa;
+ margin-top:13px;
+ line-height:1.7;
+}
+#toast{
+ font-size:11px;
+ color:var(--gold);
+ min-height:20px;
+ margin-top:10px;
+}
 .reward-flash{
- position:fixed;inset:0;background:white;
- pointer-events:none;z-index:49;opacity:0
+ position:fixed;
+ inset:0;
+ background:white;
+ pointer-events:none;
+ z-index:49;
+ opacity:0;
 }
-.reward-flash.flash{animation:flash .8s ease}
-@keyframes flash{0%{opacity:0}20%{opacity:.8}100%{opacity:0}}
+.reward-flash.flash{animation:flash .65s ease}
+@keyframes flash{
+ 0%{opacity:0}
+ 15%{opacity:.55}
+ 100%{opacity:0}
+}
+
 .discount-card{
- margin-top:30px;padding:38px 18px;
- border:1px solid #b51f2d;border-radius:20px;
+ margin-top:30px;
+ padding:38px 18px;
+ border:1px solid #b51f2d;
+ border-radius:20px;
  background:radial-gradient(ellipse at top,#402127,#171419 70%);
  box-shadow:0 0 50px #b51f2d30,inset 0 0 30px #d9b47708;
 }
 .discount{
  font-size:clamp(85px,21vw,115px);
- color:var(--gold);font-weight:900;letter-spacing:-6px;
- text-shadow:0 0 35px #d9b47745
+ color:var(--gold);
+ font-weight:900;
+ letter-spacing:-6px;
+ text-shadow:0 0 35px #d9b47745;
 }
 .discount-card h2{font-size:23px}
-.coupon-note{color:#c9c1c1;font-size:12px;line-height:1.9;margin-top:20px}
-.socials{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
-.social{
- display:flex;justify-content:center;align-items:center;gap:10px;
- min-height:54px;padding:12px 8px;
- border:1px solid #4b3c41;border-radius:12px;
- text-decoration:none;color:#f4f0ed;font-size:10px;letter-spacing:1px;
- background:linear-gradient(120deg,#ffffff05,#00000010);
- transition:.25s
+.coupon-note{
+ color:#c9c1c1;
+ font-size:12px;
+ line-height:1.9;
+ margin-top:20px;
 }
-.social:hover{border-color:var(--red2);background:#b51f2d20;transform:translateY(-3px)}
-.social svg{width:21px;height:21px;flex-shrink:0;color:#e33140}
+
+.socials{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+ margin-top:30px;
+}
+.social{
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ gap:10px;
+ min-height:54px;
+ padding:12px 8px;
+ border:1px solid #4b3c41;
+ border-radius:12px;
+ text-decoration:none;
+ color:#f4f0ed;
+ font-size:10px;
+ letter-spacing:1px;
+ background:linear-gradient(120deg,#ffffff05,#00000010);
+ transition:.25s;
+}
+.social:hover{
+ border-color:var(--red2);
+ background:#b51f2d20;
+ transform:translateY(-3px);
+}
+.social svg{
+ width:21px;
+ height:21px;
+ flex-shrink:0;
+ color:#e33140;
+}
 .social.full{grid-column:1/-1}
 .review{border-color:#a88c5c;color:var(--gold)}
 .review svg{color:var(--gold)}
+
 footer{
- text-align:center;padding:45px 15px 35px;
- color:#777;font-size:9px;letter-spacing:3px;position:relative;z-index:2
+ text-align:center;
+ padding:45px 15px 35px;
+ color:#777;
+ font-size:9px;
+ letter-spacing:3px;
+ position:relative;
+ z-index:2;
 }
+
 @media(max-width:420px){
  header{padding:10px 4%}
  .logo{width:105px}
@@ -327,35 +521,48 @@ footer{
  .message p{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){
- *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important}
+ *,*:before,*:after{
+  scroll-behavior:auto!important;
+  animation-duration:.01ms!important;
+  transition-duration:.01ms!important;
+ }
 }
 </style>
 </head>
 
 <body>
+
 <canvas id="fireworks"></canvas>
 <div class="reward-flash" id="flash"></div>
 <div id="sparkles"></div>
 
 <header>
- <img class="logo" src="images/logo.png.png" alt="CleanKCars logo">
+ <img class="logo" src="images/cleankcarslogo.png" alt="CleanKCars logo">
  <div class="header-actions">
   <button class="language" id="language" type="button">EN / PT</button>
  </div>
 </header>
 
 <section class="hero">
- <img class="hero-logo" src="images/logo.png.png" alt="CleanKCars">
+ <img class="hero-logo" src="images/cleankcarslogo.png" alt="CleanKCars">
+
  <div class="eyebrow" data-en="A SPECIAL MESSAGE FOR YOU" data-pt="UMA MENSAGEM ESPECIAL PARA VOCÊ">A SPECIAL MESSAGE FOR YOU</div>
+
  <h1>HAPPY<br><span>NEW YEAR</span></h1>
+
  <div class="year">2027</div>
+
  <div class="subtitle" data-en="A NEW CHAPTER BEGINS" data-pt="UM NOVO CAPÍTULO COMEÇA">A NEW CHAPTER BEGINS</div>
+
  <div class="divider"></div>
+
  <p class="hero-intro" data-en="Before the year begins, there's something I want you to know." data-pt="Antes que o ano comece, existe algo que quero que você saiba.">Before the year begins, there's something I want you to know.</p>
+
  <div class="scroll-hint" data-en="SCROLL TO DISCOVER ↓" data-pt="DESLIZE PARA DESCOBRIR ↓">SCROLL TO DISCOVER ↓</div>
 </section>
 
 <section class="message" id="letter">
+
  <p class="reveal" data-en="As 2026 comes to an end, I want to take a moment to say something that comes straight from my heart." data-pt="Enquanto 2026 chega ao fim, quero tirar um momento para dizer algo que vem diretamente do meu coração."></p>
 
  <p class="reveal" data-en="Thank you for choosing CleanKCars and, most importantly, for being part of my journey this year." data-pt="Obrigado por escolher a CleanKCars e, principalmente, por fazer parte da minha jornada neste ano."></p>
@@ -370,122 +577,200 @@ footer{
 
  <p class="reveal highlight" data-en="Thank you for being part of my 2026. I can't wait to see what we'll accomplish together in 2027." data-pt="Obrigado por fazer parte do meu 2026. Mal posso esperar para ver o que vamos conquistar juntos em 2027."></p>
 
- <p class="reveal scripture" data-en="Greater love hath no man than this, that a man lay down his life for his friends.<strong>JOHN 15:13</strong>" data-pt="Ninguém tem maior amor do que este: de dar alguém a sua vida pelos seus amigos.<strong>JOÃO 15:13</strong>"></p>
+ <!-- UPDATED BIBLE VERSE -->
+ <p class="reveal scripture"
+ data-en="Cast all your anxiety on him because he cares for you.<strong>1 PETER 5:7 · NIV</strong>"
+ data-pt="Lancem sobre ele toda a sua ansiedade, porque ele tem cuidado de vocês.<strong>1 PEDRO 5:7 · NVI</strong>">
+ </p>
 
- <p class="reveal signature" data-en="With gratitude,<br>CleanKCars" data-pt="Com gratidão,<br>CleanKCars"></p>
+ <p class="reveal signature"
+ data-en="With gratitude,<br>CleanKCars"
+ data-pt="Com gratidão,<br>CleanKCars">
+ </p>
+
 </section>
 
 <section class="stage" id="surprise">
+
  <div class="divider"></div>
+
  <div class="eyebrow" data-en="BEFORE YOU GO..." data-pt="ANTES DE IR...">BEFORE YOU GO...</div>
+
  <h2 data-en="We have a surprise for you!" data-pt="Temos uma surpresa para você!">We have a surprise for you!</h2>
+
  <p class="description" data-en="Because your support deserves something special." data-pt="Porque seu apoio merece algo especial.">Because your support deserves something special.</p>
+
  <button class="button" id="surpriseBtn" data-en="REVEAL MY SURPRISE" data-pt="REVELAR MINHA SURPRESA">REVEAL MY SURPRISE</button>
+
 </section>
 
 <section class="stage" id="giftStage">
+
  <div class="eyebrow" data-en="YOUR GIFT IS WAITING" data-pt="SEU PRESENTE ESTÁ ESPERANDO">YOUR GIFT IS WAITING</div>
+
  <h2 data-en="Something special is inside..." data-pt="Tem algo especial aqui dentro...">Something special is inside...</h2>
+
  <p class="description" data-en="Tap the gift 10 times quickly to unlock your surprise!" data-pt="Toque no presente 10 vezes rapidamente para desbloquear sua surpresa!">Tap the gift 10 times quickly to unlock your surprise!</p>
 
  <div class="gift-area">
+
   <button class="gift-button" id="giftButton" aria-label="Tap to open the gift">
+
    <div class="gift-shadow"></div>
+
    <div class="gift-box">
     <div class="ribbon box-ribbon-v"></div>
     <div class="ribbon box-ribbon-h"></div>
    </div>
+
    <div class="gift-lid">
     <div class="ribbon lid-ribbon"></div>
    </div>
+
    <div class="gift-bow">
     <div class="bow-loop left"></div>
     <div class="bow-loop right"></div>
     <div class="bow-center"></div>
    </div>
+
   </button>
+
   <div class="progress-area">
+
    <div class="progress-label"><span id="count">0</span> / 10</div>
-   <div class="progress-track"><div class="progress-fill" id="progress"></div></div>
+
+   <div class="progress-track">
+    <div class="progress-fill" id="progress"></div>
+   </div>
+
    <p class="progress-help" id="giftHelp">Keep tapping quickly. Don't stop now!</p>
+
    <div id="toast"></div>
+
   </div>
  </div>
 </section>
 
 <section class="stage" id="reward">
+
  <div class="eyebrow" data-en="A GIFT FROM CLEANKCARS" data-pt="UM PRESENTE DA CLEANKCARS">A GIFT FROM CLEANKCARS</div>
+
  <h2 data-en="YOU'VE WON!" data-pt="VOCÊ GANHOU!">YOU'VE WON!</h2>
+
  <div class="discount-card">
+
   <div class="eyebrow" data-en="YOUR EXCLUSIVE REWARD" data-pt="SUA RECOMPENSA EXCLUSIVA">YOUR EXCLUSIVE REWARD</div>
+
   <div class="discount">15%</div>
+
   <h2 data-en="OFF ANY SERVICE" data-pt="DE DESCONTO EM QUALQUER SERVIÇO">OFF ANY SERVICE</h2>
+
   <div class="divider"></div>
+
   <p class="coupon-note" data-en="A little thank-you for being part of our journey. Enjoy 15% off any CleanKCars service!" data-pt="Um pequeno agradecimento por fazer parte da nossa jornada. Aproveite 15% de desconto em qualquer serviço da CleanKCars!">A little thank-you for being part of our journey. Enjoy 15% off any CleanKCars service!</p>
+
   <p class="coupon-note" data-en="Mention this gift when booking your service." data-pt="Mencione este presente ao agendar seu serviço.">Mention this gift when booking your service.</p>
+
  </div>
+
  <p class="description" data-en="Thank you for trusting CleanKCars. Here's to a brighter year together!" data-pt="Obrigado por confiar na CleanKCars. Que tenhamos um ano ainda mais brilhante juntos!">Thank you for trusting CleanKCars.</p>
+
  <a class="button" href="https://cleankcar.github.io/cleankcars/" target="_blank" rel="noopener" data-en="BOOK YOUR NEXT DETAIL ↗" data-pt="AGENDE SUA PRÓXIMA LIMPEZA ↗">BOOK YOUR NEXT DETAIL ↗</a>
+
 </section>
 
 <section class="stage" id="connect">
+
  <div class="divider"></div>
+
  <div class="eyebrow" data-en="LET'S STAY CONNECTED" data-pt="VAMOS CONTINUAR CONECTADOS">LET'S STAY CONNECTED</div>
+
  <h2>CLEAN<span style="color:var(--red2)">K</span>CARS</h2>
+
  <p class="description" data-en="Follow our journey. There's so much more ahead!" data-pt="Acompanhe nossa jornada. Ainda temos muito pela frente!">Follow our journey. There's so much more ahead!</p>
 
  <div class="socials">
+
   <a class="social" href="https://www.instagram.com/cleankcars/" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="3" y="3" width="18" height="18" rx="5"/>
+    <circle cx="12" cy="12" r="4"/>
+    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+   </svg>
    INSTAGRAM ↗
   </a>
+
   <a class="social" href="https://www.tiktok.com/@cleankcars?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 3h3c.2 2.2 1.5 3.6 4 3.8v3c-1.5 0-2.8-.4-4-1.2v6.7a6.2 6.2 0 1 1-6.2-6.2c.4 0 .8 0 1.2.1v3.2a3.1 3.1 0 1 0 1.9 2.9V3z"/></svg>
+   <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M14 3h3c.2 2.2 1.5 3.6 4 3.8v3c-1.5 0-2.8-.4-4-1.2v6.7a6.2 6.2 0 1 1-6.2-6.2c.4 0 .8 0 1.2.1v3.2a3.1 3.1 0 1 0 1.9 2.9V3z"/>
+   </svg>
    TIKTOK ↗
   </a>
+
   <a class="social" href="https://www.facebook.com/cleanKcars/" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.8l.4-3.1h-3.2V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.8-.1-1.7-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8z"/></svg>
+   <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M13.5 21v-8h2.8l.4-3.1h-3.2V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.8-.1-1.7-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8z"/>
+   </svg>
    FACEBOOK ↗
   </a>
+
   <a class="social" href="https://youtube.com/@cleankcar?si=-R7kspkR1QPIDEN-" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.3V8.7l5.8 3.3z"/></svg>
+   <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.3V8.7l5.8 3.3z"/>
+   </svg>
    YOUTUBE ↗
   </a>
+
   <a class="social full" href="https://cleankcar.github.io/cleankcars/" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
+   </svg>
    MAIN WEBSITE ↗
   </a>
+
   <a class="social review full" href="https://g.page/r/Cf6KONpREdVfEBI/review" target="_blank" rel="noopener">
-   <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6 6.6 1-4.8 4.7 1.1 6.6-5.8-3.1-5.8 3.1 1.1-6.6L2.5 9l6.6-1z"/></svg>
+   <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="m12 2 2.9 6 6.6 1-4.8 4.7 1.1 6.6-5.8-3.1-5.8 3.1 1.1-6.6L2.5 9l6.6-1z"/>
+   </svg>
    RATE YOUR EXPERIENCE ON GOOGLE ↗
   </a>
+
  </div>
+
  <p class="description" data-en="Your feedback helps my small business grow. Thank you!" data-pt="Sua avaliação ajuda meu pequeno negócio a crescer. Muito obrigado!">Your feedback helps my small business grow. Thank you!</p>
+
 </section>
 
 <footer>CLEANKCARS · THANK YOU FOR 2026 · HELLO 2027</footer>
 
 <script>
+
 /* LANGUAGE */
 let language='en';
 const languageButton=document.getElementById('language');
 
 function translatePage(){
  document.documentElement.lang=language;
+
  document.querySelectorAll('[data-en]').forEach(el=>{
   el.innerHTML=el.getAttribute('data-'+language);
  });
+
  languageButton.textContent=language==='en'?'EN / PT':'PT / EN';
  updateGiftHelp();
 }
+
 languageButton.addEventListener('click',()=>{
  language=language==='en'?'pt':'en';
  translatePage();
 });
 
+
 /* BACKGROUND SPARKLES */
 const sparkContainer=document.getElementById('sparkles');
-for(let i=0;i<32;i++){
+
+for(let i=0;i<24;i++){
  const s=document.createElement('span');
  s.className='spark';
  s.style.left=Math.random()*100+'%';
@@ -494,35 +779,57 @@ for(let i=0;i<32;i++){
  sparkContainer.appendChild(s);
 }
 
+
 /* SCROLL REVEAL */
 const revealItems=[...document.querySelectorAll('.reveal')];
-revealItems.forEach(el=>el.innerHTML=el.getAttribute('data-en'));
+
+revealItems.forEach(el=>{
+ el.innerHTML=el.getAttribute('data-en');
+});
+
 const observer=new IntersectionObserver(entries=>{
  entries.forEach(entry=>{
-  if(entry.isIntersecting)entry.target.classList.add('visible');
+  if(entry.isIntersecting){
+   entry.target.classList.add('visible');
+  }
  });
+
  const last=revealItems[revealItems.length-1];
+
  if(last.classList.contains('visible')){
   document.getElementById('surprise').classList.add('active');
  }
+
 },{threshold:.25});
+
 revealItems.forEach(el=>observer.observe(el));
+
 
 /* STAGES */
 function showStage(id){
  const el=document.getElementById(id);
+
  el.classList.add('active');
- setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'center'}),100);
+
+ setTimeout(()=>{
+  el.scrollIntoView({
+   behavior:'smooth',
+   block:'center'
+  });
+ },100);
 }
+
 document.getElementById('surpriseBtn').addEventListener('click',()=>{
- fireworks(5);
+ fireworks(4);
  showStage('giftStage');
 });
 
-/* TEN QUICK TAPS */
+
+/* GIFT INTERACTION */
 let taps=0;
 let resetTimer=null;
 let giftUnlocked=false;
+
 const giftButton=document.getElementById('giftButton');
 const count=document.getElementById('count');
 const progress=document.getElementById('progress');
@@ -533,128 +840,215 @@ function updateGiftHelp(){
  ?'Keep tapping quickly. Don’t stop now!'
  :'Continue tocando rápido. Não pare agora!';
 }
+
 function resetGift(){
  if(giftUnlocked)return;
+
  taps=0;
  count.textContent='0';
  progress.style.width='0%';
+
  toast.textContent=language==='en'
  ?'Too slow! Let’s try again.'
- :'Muito devagar! Vamos tentar de novo.';
+ :'Muito devagar! Vamos tentar de novo!';
 }
+
 giftButton.addEventListener('click',()=>{
+
  if(giftUnlocked)return;
+
  clearTimeout(resetTimer);
+
  taps++;
+
  count.textContent=taps;
  progress.style.width=(taps*10)+'%';
+
  giftButton.classList.remove('shake');
  void giftButton.offsetWidth;
  giftButton.classList.add('shake');
+
  if(taps<10){
+
   toast.textContent=language==='en'
-   ?'Almost there... '+(10-taps)+' more!'
-   :'Está quase... faltam '+(10-taps)+'!';
+  ?'Almost there... '+(10-taps)+' more!'
+  :'Está quase... faltam '+(10-taps)+'!';
+
   resetTimer=setTimeout(resetGift,1600);
+
  }else{
+
   giftUnlocked=true;
   clearTimeout(resetTimer);
+
   giftButton.classList.add('open');
-  toast.textContent=language==='en'?'THE GIFT IS OPENING!':'O PRESENTE ESTÁ ABRINDO!';
-  document.getElementById('flash').classList.add('flash');
-  fireworks(10);
-  setTimeout(()=>{fireworks(7);showStage('reward')},1100);
-  setTimeout(()=>showStage('connect'),2800);
+
+  toast.textContent=language==='en'
+  ?'THE GIFT IS OPENING!'
+  :'O PRESENTE ESTÁ ABRINDO!';
+
+  const flash=document.getElementById('flash');
+
+  flash.classList.remove('flash');
+  void flash.offsetWidth;
+  flash.classList.add('flash');
+
+  // Lighter, shorter celebration
+  fireworks(7);
+
+  setTimeout(()=>{
+   fireworks(4);
+   showStage('reward');
+  },1100);
+
+  setTimeout(()=>{
+   showStage('connect');
+  },2800);
+
  }
+
 });
 
-/* FIREWORKS: TRAILS, BLOOMS, SPARKS */
+
+/* LIGHTWEIGHT FIREWORKS */
 const canvas=document.getElementById('fireworks');
-const ctx=canvas.getContext('2d');
+const ctx=canvas.getContext('2d',{alpha:true});
+
 let particles=[];
-let rockets=[];
+let animationRunning=false;
 
 function resizeCanvas(){
- const dpr=Math.min(window.devicePixelRatio||1,2);
- canvas.width=innerWidth*dpr;
- canvas.height=innerHeight*dpr;
+
+ const dpr=Math.min(window.devicePixelRatio||1,1.5);
+
+ canvas.width=window.innerWidth*dpr;
+ canvas.height=window.innerHeight*dpr;
+
+ canvas.style.width=window.innerWidth+'px';
+ canvas.style.height=window.innerHeight+'px';
+
  ctx.setTransform(dpr,0,0,dpr,0,0);
 }
+
 resizeCanvas();
+
 window.addEventListener('resize',resizeCanvas);
 
-function makeBurst(x,y,amount=90){
- const colors=['#d9b477','#b51f2d','#ffffff','#ed3545','#f1d5a0','#ffb8a0'];
+
+function makeBurst(x,y,amount=32){
+
+ const colors=[
+  '#d9b477',
+  '#b51f2d',
+  '#ffffff',
+  '#ed3545',
+  '#f1d5a0'
+ ];
+
  for(let i=0;i<amount;i++){
+
   const angle=Math.random()*Math.PI*2;
-  const speed=1.2+Math.random()*5.8;
+  const speed=1+Math.random()*3.3;
+
   particles.push({
-   x,y,px:x,py:y,
+   x:x,
+   y:y,
    vx:Math.cos(angle)*speed,
    vy:Math.sin(angle)*speed,
-   gravity:.035+Math.random()*.045,
+   gravity:.045,
    life:1,
-   decay:.006+Math.random()*.009,
+   decay:.025+Math.random()*.018,
    color:colors[Math.floor(Math.random()*colors.length)],
-   size:.8+Math.random()*2.1,
-   twinkle:Math.random()>.65
+   size:.8+Math.random()*1.2
   });
+
  }
- // Secondary small glitter burst
- for(let i=0;i<22;i++){
-  const angle=Math.random()*Math.PI*2;
-  const speed=1+Math.random()*3;
-  particles.push({
-   x,y,px:x,py:y,vx:Math.cos(angle)*speed,
-   vy:Math.sin(angle)*speed,gravity:.025,life:1,
-   decay:.015,color:'#fff0bd',size:1,twinkle:true
-  });
+
+ // Prevent excessive particle accumulation
+ if(particles.length>220){
+  particles=particles.slice(-220);
  }
+
+ startParticleAnimation();
 }
 
-function fireworks(amount=8){
+
+function fireworks(amount=4){
+
+ // Fewer fireworks and shorter intervals
  for(let j=0;j<amount;j++){
-  const x=innerWidth*(.1+Math.random()*.8);
-  const y=innerHeight*(.1+Math.random()*.5);
-  const delay=j*110;
+
+  const x=window.innerWidth*(.15+Math.random()*.7);
+  const y=window.innerHeight*(.12+Math.random()*.38);
+
   setTimeout(()=>{
-   makeBurst(x,y,55+Math.floor(Math.random()*30));
-  },delay);
+   makeBurst(x,y,28+Math.floor(Math.random()*12));
+  },j*120);
+
  }
+
 }
 
-function animate(){
- ctx.clearRect(0,0,innerWidth,innerHeight);
- particles=particles.filter(p=>p.life>0);
- particles.forEach(p=>{
-  p.px=p.x;p.py=p.y;
-  p.x+=p.vx;p.y+=p.vy;
-  p.vy+=p.gravity;
-  p.vx*=.992;
-  p.life-=p.decay;
-  ctx.globalAlpha=Math.max(0,p.life)*(p.twinkle?.85:1);
-  ctx.strokeStyle=p.color;
-  ctx.fillStyle=p.color;
-  ctx.lineWidth=p.size;
-  ctx.shadowBlur=7;
-  ctx.shadowColor=p.color;
-  ctx.beginPath();
-  ctx.moveTo(p.px,p.py);
-  ctx.lineTo(p.x,p.y);
-  ctx.stroke();
-  ctx.beginPath();
-  ctx.arc(p.x,p.y,p.size*.7,0,Math.PI*2);
-  ctx.fill();
- });
- ctx.globalAlpha=1;
- ctx.shadowBlur=0;
- requestAnimationFrame(animate);
+
+function startParticleAnimation(){
+
+ if(animationRunning)return;
+
+ animationRunning=true;
+ requestAnimationFrame(animateParticles);
 }
-animate();
+
+
+function animateParticles(){
+
+ ctx.clearRect(0,0,window.innerWidth,window.innerHeight);
+
+ particles=particles.filter(p=>p.life>0);
+
+ particles.forEach(p=>{
+
+  p.x+=p.vx;
+  p.y+=p.vy;
+
+  p.vy+=p.gravity;
+  p.vx*=.985;
+
+  p.life-=p.decay;
+
+  ctx.globalAlpha=Math.max(0,p.life);
+  ctx.fillStyle=p.color;
+
+  // Simple circles instead of expensive glowing trails
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
+  ctx.fill();
+
+ });
+
+ ctx.globalAlpha=1;
+
+ if(particles.length>0){
+
+  requestAnimationFrame(animateParticles);
+
+ }else{
+
+  animationRunning=false;
+  ctx.clearRect(0,0,window.innerWidth,window.innerHeight);
+
+ }
+
+}
+
 
 /* SMALL OPENING CELEBRATION */
-setTimeout(()=>fireworks(1),1200);
+setTimeout(()=>{
+ fireworks(2);
+},1200);
+
 </script>
+
 </body>
 </html>
+
 
