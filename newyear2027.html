@@ -5,14 +5,45 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#09090b">
-<title>Happy New Year 2027 | CleanKCars</title>
 
-<!-- LOGO E FAVICON -->
-<link rel="icon" type="image/png" href="images/logo.png.png">
-<link rel="apple-touch-icon" href="images/logo.png.png">
-<meta property="og:title" content="Happy New Year 2027 | CleanKCars">
-<meta property="og:description" content="A special thank you and a gift from CleanKCars.">
-<meta property="og:image" content="images/logo.png.png">
+<!-- PAGE TITLE -->
+<title>A Special New Year Surprise for You! | CleanKCars</title>
+
+<!-- FAVICON -->
+<link rel="icon" type="image/png"
+href="https://cleankcar.github.io/cleankcars/images/cleankcarslogo.png">
+<link rel="apple-touch-icon"
+href="https://cleankcar.github.io/cleankcars/images/cleankcarslogo.png">
+
+<!-- WHATSAPP / FACEBOOK PREVIEW -->
+<meta property="og:type" content="website">
+
+<meta property="og:title"
+content="A Special New Year Surprise for You! | CleanKCars">
+
+<meta property="og:description"
+content="Thank you for being part of our 2026. Your special gift is waiting!">
+
+<meta property="og:url"
+content="https://cleankcar.github.io/cleankcars/newyear2027.html">
+
+<meta property="og:image"
+content="https://cleankcar.github.io/cleankcars/images/share-preview.png">
+
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- WHATSAPP / TWITTER LARGE PREVIEW -->
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title"
+content="A Special New Year Surprise for You! | CleanKCars">
+
+<meta name="twitter:description"
+content="Thank you for being part of our 2026. Your special gift is waiting!">
+
+<meta name="twitter:image"
+content="https://cleankcar.github.io/cleankcars/images/share-preview.png">
 
 <style>
 :root{
@@ -38,6 +69,7 @@ body{
 }
 button,a{-webkit-tap-highlight-color:transparent}
 button{font-family:inherit}
+
 #fireworks{
  position:fixed;inset:0;width:100%;height:100%;
  pointer-events:none;z-index:50
@@ -61,12 +93,11 @@ header{
 }
 .logo{width:125px;height:48px;object-fit:contain;object-position:left center}
 .header-actions{display:flex;align-items:center;gap:9px}
-.language,.sound-button{
+.language{
  color:white;background:#201b20;border:1px solid #65414a;
  padding:10px 13px;border-radius:30px;font-size:10px;
  letter-spacing:1px;cursor:pointer
 }
-.sound-button{color:var(--gold)}
 section{
  max-width:700px;margin:auto;padding:110px 25px 65px;
  text-align:center;position:relative;z-index:2
@@ -291,7 +322,7 @@ footer{
  header{padding:10px 4%}
  .logo{width:105px}
  .header-actions{gap:5px}
- .language,.sound-button{padding:9px 10px;font-size:9px}
+ .language{padding:9px 10px;font-size:9px}
  section{padding-left:20px;padding-right:20px}
  .message p{font-size:15px}
 }
@@ -309,7 +340,6 @@ footer{
 <header>
  <img class="logo" src="images/logo.png.png" alt="CleanKCars logo">
  <div class="header-actions">
-  <button class="sound-button" id="soundButton" type="button">♪ SOUND OFF</button>
   <button class="language" id="language" type="button">EN / PT</button>
  </div>
 </header>
@@ -453,118 +483,6 @@ languageButton.addEventListener('click',()=>{
  translatePage();
 });
 
-/* AMBIENT ORIGINAL SYNTH MUSIC + FIREWORK AUDIO */
-let audioContext=null;
-let soundEnabled=false;
-let musicNodes=[];
-let musicTimer=null;
-let chordIndex=0;
-
-const chords=[
- [196,246.94,293.66,392],
- [174.61,220,261.63,349.23],
- [146.83,196,246.94,293.66],
- [164.81,220,261.63,329.63]
-];
-
-function getAudio(){
- if(!audioContext){
-  const AC=window.AudioContext||window.webkitAudioContext;
-  if(!AC)return null;
-  audioContext=new AC();
- }
- if(audioContext.state==='suspended')audioContext.resume();
- return audioContext;
-}
-
-function playPadChord(){
- if(!soundEnabled)return;
- const ac=getAudio();
- if(!ac)return;
- const now=ac.currentTime;
- const notes=chords[chordIndex%chords.length];
- chordIndex++;
- notes.forEach((freq,i)=>{
-  const osc=ac.createOscillator();
-  const gain=ac.createGain();
-  const filter=ac.createBiquadFilter();
-  osc.type=i===0?'sine':'triangle';
-  osc.frequency.value=freq;
-  filter.type='lowpass';
-  filter.frequency.value=650;
-  gain.gain.setValueAtTime(0,now);
-  gain.gain.linearRampToValueAtTime(i===0?.025:.012,now+2);
-  gain.gain.setTargetAtTime(.001,now+6,2);
-  osc.connect(filter);filter.connect(gain);gain.connect(ac.destination);
-  osc.start(now);osc.stop(now+12);
-  musicNodes.push(osc);
- });
-}
-
-function startMusic(){
- if(musicTimer)clearInterval(musicTimer);
- chordIndex=0;
- playPadChord();
- musicTimer=setInterval(playPadChord,7500);
-}
-
-function stopMusic(){
- if(musicTimer)clearInterval(musicTimer);
- musicTimer=null;
-}
-
-function fireworkSound(){
- if(!soundEnabled)return;
- const ac=getAudio();
- if(!ac)return;
- const now=ac.currentTime;
-
- // Deep, short cinematic boom
- const boom=ac.createOscillator();
- const boomGain=ac.createGain();
- boom.type='sine';
- boom.frequency.setValueAtTime(105,now);
- boom.frequency.exponentialRampToValueAtTime(36,now+.48);
- boomGain.gain.setValueAtTime(.0001,now);
- boomGain.gain.exponentialRampToValueAtTime(.22,now+.018);
- boomGain.gain.exponentialRampToValueAtTime(.0001,now+.65);
- boom.connect(boomGain);boomGain.connect(ac.destination);
- boom.start(now);boom.stop(now+.7);
-
- // Crackling firework tail
- const length=Math.floor(ac.sampleRate*.65);
- const buffer=ac.createBuffer(1,length,ac.sampleRate);
- const data=buffer.getChannelData(0);
- for(let i=0;i<length;i++){
-  data[i]=(Math.random()*2-1)*Math.pow(1-i/length,2);
- }
- const noise=ac.createBufferSource();
- const filter=ac.createBiquadFilter();
- const noiseGain=ac.createGain();
- noise.buffer=buffer;
- filter.type='lowpass';
- filter.frequency.setValueAtTime(5000,now);
- filter.frequency.exponentialRampToValueAtTime(500,now+.55);
- noiseGain.gain.setValueAtTime(.0001,now);
- noiseGain.gain.exponentialRampToValueAtTime(.095,now+.025);
- noiseGain.gain.exponentialRampToValueAtTime(.0001,now+.6);
- noise.connect(filter);filter.connect(noiseGain);noiseGain.connect(ac.destination);
- noise.start(now);noise.stop(now+.65);
-}
-
-const soundButton=document.getElementById('soundButton');
-soundButton.addEventListener('click',()=>{
- soundEnabled=!soundEnabled;
- if(soundEnabled){
-  getAudio();
-  startMusic();
-  soundButton.textContent='♪ SOUND ON';
- }else{
-  stopMusic();
-  soundButton.textContent='♪ SOUND OFF';
- }
-});
-
 /* BACKGROUND SPARKLES */
 const sparkContainer=document.getElementById('sparkles');
 for(let i=0;i<32;i++){
@@ -597,7 +515,7 @@ function showStage(id){
  setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'center'}),100);
 }
 document.getElementById('surpriseBtn').addEventListener('click',()=>{
- fireworks(12);
+ fireworks(5);
  showStage('giftStage');
 });
 
@@ -644,8 +562,8 @@ giftButton.addEventListener('click',()=>{
   giftButton.classList.add('open');
   toast.textContent=language==='en'?'THE GIFT IS OPENING!':'O PRESENTE ESTÁ ABRINDO!';
   document.getElementById('flash').classList.add('flash');
-  fireworks(24);
-  setTimeout(()=>{fireworks(18);showStage('reward')},1100);
+  fireworks(10);
+  setTimeout(()=>{fireworks(7);showStage('reward')},1100);
   setTimeout(()=>showStage('connect'),2800);
  }
 });
@@ -655,6 +573,7 @@ const canvas=document.getElementById('fireworks');
 const ctx=canvas.getContext('2d');
 let particles=[];
 let rockets=[];
+
 function resizeCanvas(){
  const dpr=Math.min(window.devicePixelRatio||1,2);
  canvas.width=innerWidth*dpr;
@@ -697,10 +616,9 @@ function fireworks(amount=8){
  for(let j=0;j<amount;j++){
   const x=innerWidth*(.1+Math.random()*.8);
   const y=innerHeight*(.1+Math.random()*.5);
-  const delay=j*85;
+  const delay=j*110;
   setTimeout(()=>{
-   makeBurst(x,y,75+Math.floor(Math.random()*45));
-   fireworkSound();
+   makeBurst(x,y,55+Math.floor(Math.random()*30));
   },delay);
  }
 }
@@ -735,7 +653,8 @@ function animate(){
 animate();
 
 /* SMALL OPENING CELEBRATION */
-setTimeout(()=>fireworks(3),1200);
+setTimeout(()=>fireworks(1),1200);
 </script>
 </body>
 </html>
+
