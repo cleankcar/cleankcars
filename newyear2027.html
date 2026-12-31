@@ -3,181 +3,316 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101014">
-<meta property="og:title" content="A Special Gift for You | CleanKCars 2027">
-<meta property="og:description" content="Thank you for being part of our journey.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09090b">
+<meta property="og:title" content="Happy New Year 2027 | CleanKCars">
+<meta property="og:description" content="A special thank you and a gift from CleanKCars.">
 <title>Happy New Year 2027 | CleanKCars</title>
 
 <style>
 :root{
- --bg:#0b0b0e;
- --panel:#17171c;
- --red:#a91f2b;
- --red2:#e13a43;
+ --black:#09090b;
+ --panel:#151519;
+ --red:#b51f2d;
+ --red2:#ed3545;
  --gold:#d9b477;
- --white:#f7f5f1;
- --muted:#aaa7a7;
+ --white:#f7f4ef;
+ --muted:#aaa6a6;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
- background:radial-gradient(ellipse at 50% 0%,#292027,#101014 48%,#08080a);
+ background:radial-gradient(ellipse at 50% 5%,#302027 0%,#111014 42%,#070709 100%);
  color:var(--white);
  font-family:Arial,Helvetica,sans-serif;
  overflow-x:hidden;
+ min-height:100vh;
 }
 button,a{-webkit-tap-highlight-color:transparent}
 button{font-family:inherit}
 #fireworks{
  position:fixed;inset:0;width:100%;height:100%;
- pointer-events:none;z-index:30
+ pointer-events:none;z-index:50
+}
+#sparkles{
+ position:fixed;inset:0;pointer-events:none;z-index:1;
+ overflow:hidden
+}
+.spark{
+ position:absolute;width:3px;height:3px;border-radius:50%;
+ background:var(--gold);box-shadow:0 0 12px var(--gold);
+ animation:twinkle 3s infinite ease-in-out
+}
+@keyframes twinkle{
+ 0%,100%{opacity:.1;transform:scale(.5)}
+ 50%{opacity:.9;transform:scale(1.5)}
 }
 header{
- position:fixed;top:0;left:0;width:100%;z-index:20;
- display:flex;align-items:center;justify-content:space-between;
+ position:fixed;top:0;left:0;width:100%;z-index:40;
+ display:flex;justify-content:space-between;align-items:center;
  padding:12px 6%;
- background:#0a0a0bd9;backdrop-filter:blur(14px);
+ background:#09090be8;backdrop-filter:blur(16px);
  border-bottom:1px solid #ffffff12
 }
 .logo{width:125px;height:48px;object-fit:contain;object-position:left center}
 .language{
- color:white;background:#202026;border:1px solid #51434a;
- padding:10px 14px;border-radius:30px;font-size:11px;
- cursor:pointer;letter-spacing:1px
+ color:white;background:#201b20;border:1px solid #65414a;
+ padding:10px 15px;border-radius:30px;font-size:10px;
+ letter-spacing:1.5px;cursor:pointer
 }
-section{max-width:680px;margin:auto;padding:110px 25px 65px;text-align:center}
+section{
+ max-width:700px;margin:auto;padding:110px 25px 65px;
+ text-align:center;position:relative;z-index:2
+}
 .hero{
  min-height:100svh;display:flex;flex-direction:column;
- justify-content:center;align-items:center
+ align-items:center;justify-content:center
 }
-.hero-logo{width:min(230px,65vw);height:auto;object-fit:contain;margin-bottom:30px}
-.eyebrow{font-size:10px;letter-spacing:4px;color:var(--gold);margin-bottom:22px}
-h1{font-size:clamp(47px,12vw,82px);font-weight:900;line-height:.94;letter-spacing:-4px}
+.hero-logo{
+ width:min(250px,65vw);max-height:190px;
+ object-fit:contain;margin-bottom:28px;
+ filter:drop-shadow(0 0 25px #b51f2d28)
+}
+.eyebrow{
+ color:var(--gold);font-size:10px;letter-spacing:4px;
+ margin-bottom:22px
+}
+h1{
+ font-size:clamp(46px,12vw,83px);
+ line-height:.93;letter-spacing:-4px;font-weight:900
+}
 h1 span{color:var(--red2)}
 .year{
- font-size:clamp(75px,18vw,115px);font-weight:900;
- color:var(--gold);letter-spacing:-5px;margin:12px 0
+ font-size:clamp(85px,20vw,125px);font-weight:900;
+ letter-spacing:-6px;color:var(--gold);
+ text-shadow:0 0 45px #d9b47730;margin:10px 0
 }
-.subtitle{font-size:11px;letter-spacing:3px;color:#aaa}
+.subtitle{font-size:10px;letter-spacing:4px;color:#aaa}
 .divider{
  height:1px;width:100%;margin:35px 0;
  background:linear-gradient(90deg,transparent,var(--red),var(--gold),transparent)
 }
-.hero-intro{font-size:15px;line-height:1.8;color:#d2ced0}
+.hero-intro{font-size:14px;line-height:1.9;color:#d1cbcb}
 .scroll-hint{
- margin-top:65px;font-size:10px;letter-spacing:3px;color:var(--gold);
- animation:float 1.8s infinite
+ color:var(--gold);font-size:10px;letter-spacing:3px;
+ margin-top:65px;animation:float 1.8s infinite
 }
-@keyframes float{50%{transform:translateY(8px)}}
-.message{padding-top:60px}
+@keyframes float{50%{transform:translateY(9px)}}
+.message{padding-top:55px}
 .message p{
- color:#d5d1d0;font-size:16px;line-height:1.95;
- margin-bottom:42px
+ color:#d6d1d0;font-size:16px;line-height:2;
+ margin-bottom:43px
 }
 .message .highlight{color:var(--gold);font-size:18px}
 .message .scripture{
- border-left:2px solid var(--red);
- padding:18px 18px;text-align:left;
- background:#ffffff06;border-radius:0 12px 12px 0;
- font-style:italic
+ padding:22px;text-align:left;font-style:italic;
+ border-left:2px solid var(--red2);
+ background:linear-gradient(110deg,#b51f2d12,#ffffff04);
+ border-radius:0 12px 12px 0
 }
 .message .scripture strong{
  display:block;color:var(--gold);font-size:11px;
- letter-spacing:2px;margin-top:12px;font-style:normal
+ letter-spacing:2px;margin-top:15px;font-style:normal
 }
 .message .signature{color:var(--gold);font-weight:bold}
 .reveal{
- opacity:.05;transform:translateY(22px);
- transition:opacity .9s ease,transform .9s ease
+ opacity:0;transform:translateY(30px);
+ transition:opacity 1s ease,transform 1s ease
 }
 .reveal.visible{opacity:1;transform:translateY(0)}
-.stage{display:none;padding:65px 22px;text-align:center}
-.stage.active{display:block;animation:appear .85s ease}
+.stage{
+ display:none;padding:75px 22px;text-align:center
+}
+.stage.active{display:block;animation:appear 1s ease}
 @keyframes appear{
  from{opacity:0;transform:translateY(25px)}
  to{opacity:1;transform:translateY(0)}
 }
-h2{font-size:clamp(26px,7vw,35px);line-height:1.25}
-.description{font-size:14px;line-height:1.8;color:var(--muted);margin-top:16px}
+h2{
+ font-size:clamp(27px,7vw,39px);
+ line-height:1.25;letter-spacing:-1px
+}
+.description{
+ font-size:14px;line-height:1.9;color:var(--muted);
+ margin-top:17px
+}
 .button{
- display:inline-block;margin-top:28px;padding:16px 27px;
- border:0;border-radius:40px;
- background:linear-gradient(120deg,#d9b477,#f0d9a8);
- color:#17110b;font-size:11px;font-weight:900;
- letter-spacing:1.7px;cursor:pointer;
- box-shadow:0 0 28px #d9b4772b;
- text-decoration:none;transition:transform .2s
+ display:inline-block;margin-top:30px;padding:17px 28px;
+ border:1px solid #f1d9a7;border-radius:50px;
+ background:linear-gradient(120deg,#d9b477,#f3dcae);
+ color:#17110b;font-size:10px;font-weight:900;
+ letter-spacing:1.7px;cursor:pointer;text-decoration:none;
+ box-shadow:0 0 25px #d9b47730,0 0 55px #d9b47710;
+ transition:transform .2s,box-shadow .2s
+}
+.button:hover{
+ transform:translateY(-3px);
+ box-shadow:0 0 35px #d9b47765
 }
 .button:active{transform:scale(.96)}
-.gift-wrap{margin:35px auto 0;max-width:300px}
-.gift{
- border:0;background:none;color:white;cursor:pointer;
- font-size:100px;display:block;margin:auto;
- filter:drop-shadow(0 0 20px #d9b47755);
- transition:transform .15s;
- touch-action:manipulation
+/* GIFT BOX - DRAWN IN CSS */
+.gift-area{margin:55px auto 10px}
+.gift-button{
+ position:relative;width:240px;height:220px;
+ margin:auto;display:block;border:0;background:none;
+ cursor:pointer;touch-action:manipulation;
 }
-.gift.shake{animation:shake .28s}
-@keyframes shake{
+.gift-box{
+ position:absolute;width:180px;height:125px;
+ left:30px;bottom:20px;
+ background:linear-gradient(125deg,#29292e,#101013 65%,#050506);
+ border:1px solid #49454a;border-radius:5px;
+ box-shadow:0 18px 35px #000b, inset 0 2px 8px #ffffff18;
+}
+.gift-lid{
+ position:absolute;width:200px;height:42px;
+ left:20px;bottom:139px;
+ background:linear-gradient(120deg,#29292e,#08080a);
+ border:1px solid #55474a;border-radius:5px;
+ box-shadow:0 8px 18px #0009;
+ transform-origin:15% 100%;
+ transition:transform .7s cubic-bezier(.2,.8,.2,1),bottom .7s;
+ z-index:3
+}
+.gift-ribbon{
+ position:absolute;background:linear-gradient(90deg,#85101b,#ed3545,#9e1423);
+ box-shadow:0 0 12px #ed354540;
+}
+.gift-box .vertical{
+ width:28px;height:125px;left:76px;top:0
+}
+.gift-box .horizontal{
+ height:22px;width:180px;left:0;top:48px
+}
+.gift-lid .vertical{
+ width:28px;height:42px;left:85px;top:0
+}
+.gift-bow{
+ position:absolute;left:82px;bottom:174px;
+ width:76px;height:48px;z-index:5;
+ transition:transform .6s,opacity .5s
+}
+.bow-loop{
+ position:absolute;width:40px;height:27px;
+ border:9px solid #e22c3d;border-radius:80% 80% 20% 80%;
+ box-shadow:0 0 12px #ed354555;
+}
+.bow-loop.left{left:0;top:10px;transform:rotate(30deg)}
+.bow-loop.right{right:0;top:10px;transform:scaleX(-1) rotate(30deg)}
+.bow-center{
+ position:absolute;left:29px;top:19px;width:19px;height:17px;
+ background:#a71323;border-radius:5px;z-index:2;
+ box-shadow:0 0 10px #ed3545
+}
+.gift-shadow{
+ position:absolute;bottom:7px;left:20px;width:200px;height:15px;
+ border-radius:50%;background:#0008;filter:blur(7px)
+}
+.gift-button.shake{animation:giftShake .28s ease}
+@keyframes giftShake{
  0%,100%{transform:rotate(0) scale(1)}
- 20%{transform:rotate(-10deg) scale(1.06)}
- 50%{transform:rotate(10deg) scale(1.1)}
- 80%{transform:rotate(-7deg)}
+ 20%{transform:rotate(-6deg) scale(1.03)}
+ 50%{transform:rotate(6deg) scale(1.07)}
+ 80%{transform:rotate(-4deg)}
 }
-.progress-area{margin:25px auto;max-width:260px}
-.progress-label{font-size:11px;color:var(--gold);letter-spacing:2px}
+.gift-button.open .gift-lid{
+ transform:translate(28px,-65px) rotate(22deg);
+}
+.gift-button.open .gift-bow{
+ transform:translateY(-55px) rotate(30deg) scale(.4);
+ opacity:0
+}
+.gift-button.open .gift-box{
+ box-shadow:0 0 35px #d9b47760,0 0 75px #b51f2d40;
+}
+.progress-area{max-width:260px;margin:25px auto}
+.progress-label{
+ color:var(--gold);font-size:12px;letter-spacing:3px
+}
 .progress-track{
- height:7px;background:#333039;border-radius:20px;
- overflow:hidden;margin-top:12px
+ height:8px;background:#343038;border-radius:30px;
+ overflow:hidden;margin-top:13px
 }
 .progress-fill{
- width:0;height:100%;background:linear-gradient(90deg,var(--red),var(--gold));
- transition:width .2s
+ width:0;height:100%;
+ background:linear-gradient(90deg,#9c1422,#e13a43,#d9b477);
+ transition:width .18s
 }
-.progress-help{font-size:11px;color:#999;margin-top:12px;line-height:1.6}
-.socials{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
-.social{
- display:block;text-decoration:none;color:#f4f0ed;
- padding:15px 8px;border:1px solid #40383b;
- border-radius:12px;font-size:11px;letter-spacing:1px;
- transition:.2s
+.progress-help{font-size:11px;color:#aaa;margin-top:13px;line-height:1.7}
+#toast{font-size:11px;color:var(--gold);min-height:20px;margin-top:10px}
+.reward-flash{
+ position:fixed;inset:0;background:white;
+ pointer-events:none;z-index:49;opacity:0
 }
-.social:hover{border-color:var(--red2);background:#a91f2b20}
+.reward-flash.flash{animation:flash .8s ease}
+@keyframes flash{
+ 0%{opacity:0}20%{opacity:.8}100%{opacity:0}
+}
 .discount-card{
- margin-top:30px;padding:35px 17px;
- border:1px solid #a91f2b;border-radius:20px;
- background:radial-gradient(ellipse at top,#352025,#151419 70%);
- box-shadow:0 0 55px #a91f2b25
+ margin-top:30px;padding:38px 18px;
+ border:1px solid #b51f2d;border-radius:20px;
+ background:radial-gradient(ellipse at top,#402127,#171419 70%);
+ box-shadow:0 0 50px #b51f2d30, inset 0 0 30px #d9b47708;
 }
-.discount{font-size:clamp(75px,19vw,105px);font-weight:900;color:var(--gold);letter-spacing:-5px}
+.discount{
+ font-size:clamp(85px,21vw,115px);
+ color:var(--gold);font-weight:900;letter-spacing:-6px;
+ text-shadow:0 0 35px #d9b47745
+}
 .discount-card h2{font-size:23px}
-.coupon-note{font-size:12px;line-height:1.8;color:#c4bfc0;margin-top:20px}
-.review{border-color:#a78b5b;background:#201b19}
-footer{
- text-align:center;padding:40px 15px;
- color:#777;font-size:9px;letter-spacing:3px
+.coupon-note{
+ color:#c9c1c1;font-size:12px;line-height:1.9;margin-top:20px
 }
-#toast{font-size:12px;color:var(--gold);min-height:20px;margin-top:12px}
-@media(max-width:400px){
+.socials{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:12px;margin-top:30px
+}
+.social{
+ display:flex;justify-content:center;align-items:center;
+ min-height:52px;padding:12px 8px;
+ border:1px solid #4b3c41;border-radius:12px;
+ text-decoration:none;color:#f4f0ed;
+ font-size:10px;letter-spacing:1px;
+ background:linear-gradient(120deg,#ffffff05,#00000010);
+ transition:.25s
+}
+.social:hover{
+ border-color:var(--red2);
+ background:#b51f2d20;
+ transform:translateY(-3px)
+}
+.social.full{grid-column:1/-1}
+.review{border-color:#a88c5c;color:var(--gold)}
+footer{
+ text-align:center;padding:45px 15px 35px;
+ color:#777;font-size:9px;letter-spacing:3px;
+ position:relative;z-index:2
+}
+@media(max-width:420px){
  header{padding:10px 4%}
- .logo{width:108px}
+ .logo{width:110px}
  section{padding-left:20px;padding-right:20px}
  .message p{font-size:15px}
+ .gift-button{transform:scale(.92)}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important}
 }
 </style>
 </head>
 
 <body>
 <canvas id="fireworks"></canvas>
+<div class="reward-flash" id="flash"></div>
+<div id="sparkles"></div>
 
 <header>
- <img class="logo" src="images/cleankcars-logo.png" alt="CleanKCars logo">
+ <img class="logo" src="images/logo.png.png" alt="CleanKCars logo">
  <button class="language" id="language" type="button">EN / PT</button>
 </header>
 
 <section class="hero">
- <img class="hero-logo" src="images/cleankcars-logo.png" alt="CleanKCars">
+ <img class="hero-logo" src="images/logo.png.png" alt="CleanKCars">
  <div class="eyebrow" data-en="A SPECIAL MESSAGE FOR YOU" data-pt="UMA MENSAGEM ESPECIAL PARA VOCÊ">A SPECIAL MESSAGE FOR YOU</div>
  <h1>HAPPY<br><span>NEW YEAR</span></h1>
  <div class="year">2027</div>
@@ -212,20 +347,34 @@ footer{
  <div class="eyebrow" data-en="BEFORE YOU GO..." data-pt="ANTES DE IR...">BEFORE YOU GO...</div>
  <h2 data-en="We have a surprise for you!" data-pt="Temos uma surpresa para você!">We have a surprise for you!</h2>
  <p class="description" data-en="Because your support deserves something special." data-pt="Porque seu apoio merece algo especial.">Because your support deserves something special.</p>
- <button class="button" id="surpriseBtn" data-en="SHOW ME THE SURPRISE" data-pt="QUERO VER A SURPRESA">SHOW ME THE SURPRISE</button>
+ <button class="button" id="surpriseBtn" data-en="REVEAL MY SURPRISE" data-pt="REVELAR MINHA SURPRESA">REVEAL MY SURPRISE</button>
 </section>
 
 <section class="stage" id="giftStage">
  <div class="eyebrow" data-en="YOUR GIFT IS WAITING" data-pt="SEU PRESENTE ESTÁ ESPERANDO">YOUR GIFT IS WAITING</div>
- <h2 data-en="Let's unwrap something special!" data-pt="Vamos abrir algo especial!">Let's unwrap something special!</h2>
- <p class="description" data-en="Tap the gift 10 times quickly to reveal your surprise." data-pt="Toque no presente 10 vezes rapidamente para revelar sua surpresa.">Tap the gift 10 times quickly to reveal your surprise.</p>
+ <h2 data-en="Something special is inside..." data-pt="Tem algo especial aqui dentro...">Something special is inside...</h2>
+ <p class="description" data-en="Tap the gift 10 times quickly to unlock your surprise!" data-pt="Toque no presente 10 vezes rapidamente para desbloquear sua surpresa!">Tap the gift 10 times quickly to unlock your surprise!</p>
 
- <div class="gift-wrap">
-  <button class="gift" id="giftButton" aria-label="Tap the gift to open">🎁</button>
+ <div class="gift-area">
+  <button class="gift-button" id="giftButton" aria-label="Tap to open the gift">
+   <div class="gift-shadow"></div>
+   <div class="gift-box">
+    <div class="gift-ribbon vertical"></div>
+    <div class="gift-ribbon horizontal"></div>
+   </div>
+   <div class="gift-lid">
+    <div class="gift-ribbon vertical"></div>
+   </div>
+   <div class="gift-bow">
+    <div class="bow-loop left"></div>
+    <div class="bow-loop right"></div>
+    <div class="bow-center"></div>
+   </div>
+  </button>
   <div class="progress-area">
    <div class="progress-label"><span id="count">0</span> / 10</div>
    <div class="progress-track"><div class="progress-fill" id="progress"></div></div>
-   <p class="progress-help" id="giftHelp">Keep tapping! Don't stop now!</p>
+   <p class="progress-help" id="giftHelp">Keep tapping quickly. Don't stop now!</p>
    <div id="toast"></div>
   </div>
  </div>
@@ -243,7 +392,7 @@ footer{
   <p class="coupon-note" data-en="Mention this gift when booking your service." data-pt="Mencione este presente ao agendar seu serviço.">Mention this gift when booking your service.</p>
  </div>
  <p class="description" data-en="Thank you for trusting CleanKCars. Here's to a brighter year together!" data-pt="Obrigado por confiar na CleanKCars. Que tenhamos um ano ainda mais brilhante juntos!">Thank you for trusting CleanKCars.</p>
- <a class="button" href="https://cleankcar.github.io/cleankcars/" data-en="BOOK YOUR NEXT DETAIL ↗" data-pt="AGENDE SUA PRÓXIMA LIMPEZA ↗">BOOK YOUR NEXT DETAIL ↗</a>
+ <a class="button" href="https://cleankcar.github.io/cleankcars/" target="_blank" rel="noopener" data-en="BOOK YOUR NEXT DETAIL ↗" data-pt="AGENDE SUA PRÓXIMA LIMPEZA ↗">BOOK YOUR NEXT DETAIL ↗</a>
 </section>
 
 <section class="stage" id="connect">
@@ -254,108 +403,127 @@ footer{
 
  <div class="socials">
   <a class="social" href="https://www.instagram.com/cleankcars/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
-  <!-- Replace # with your real TikTok profile -->
-  <a class="social" href="#" target="_blank" rel="noopener">TIKTOK ↗</a>
-  <!-- Replace # with your real Facebook page -->
-  <a class="social" href="#" target="_blank" rel="noopener">FACEBOOK ↗</a>
-  <!-- Replace # with your real YouTube channel -->
-  <a class="social" href="#" target="_blank" rel="noopener">YOUTUBE ↗</a>
-  <a class="social" style="grid-column:1/-1" href="https://cleankcar.github.io/cleankcars/" target="_blank" rel="noopener">MAIN WEBSITE ↗</a>
-  <!-- Replace the URL below with your Google review link -->
-  <a class="social review" style="grid-column:1/-1" href="YOUR_GOOGLE_REVIEW_LINK" target="_blank" rel="noopener">★ RATE YOUR EXPERIENCE ON GOOGLE ↗</a>
+  <a class="social" href="https://www.tiktok.com/@cleankcars?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener">TIKTOK ↗</a>
+  <a class="social" href="https://www.facebook.com/cleanKcars/" target="_blank" rel="noopener">FACEBOOK ↗</a>
+  <a class="social" href="https://youtube.com/@cleankcar?si=-R7kspkR1QPIDEN-" target="_blank" rel="noopener">YOUTUBE ↗</a>
+  <a class="social full" href="https://cleankcar.github.io/cleankcars/" target="_blank" rel="noopener">MAIN WEBSITE ↗</a>
+  <!-- Replace this temporary address with your direct Google review link -->
+  <a class="social review full" href="YOUR_GOOGLE_REVIEW_LINK" target="_blank" rel="noopener">★ RATE YOUR EXPERIENCE ON GOOGLE ↗</a>
  </div>
  <p class="description" data-en="Your feedback helps my small business grow. Thank you!" data-pt="Sua avaliação ajuda meu pequeno negócio a crescer. Muito obrigado!">Your feedback helps my small business grow. Thank you!</p>
 </section>
 
-<footer>CLEAN K CARS · THANK YOU FOR 2026 · HELLO 2027</footer>
+<footer>CLEANKCARS · THANK YOU FOR 2026 · HELLO 2027</footer>
 
 <script>
 /* LANGUAGE */
 let language='en';
-const langButton=document.getElementById('language');
+const languageButton=document.getElementById('language');
 
 function translatePage(){
  document.documentElement.lang=language;
  document.querySelectorAll('[data-en]').forEach(el=>{
   el.innerHTML=el.getAttribute('data-'+language);
  });
- langButton.textContent=language==='en'?'EN / PT':'PT / EN';
- updateGiftText();
+ languageButton.textContent=language==='en'?'EN / PT':'PT / EN';
+ updateGiftHelp();
 }
-langButton.addEventListener('click',()=>{
+languageButton.addEventListener('click',()=>{
  language=language==='en'?'pt':'en';
  translatePage();
 });
 
+/* BACKGROUND SPARKLES */
+const sparkContainer=document.getElementById('sparkles');
+for(let i=0;i<32;i++){
+ const s=document.createElement('span');
+ s.className='spark';
+ s.style.left=Math.random()*100+'%';
+ s.style.top=Math.random()*100+'%';
+ s.style.animationDelay=Math.random()*3+'s';
+ sparkContainer.appendChild(s);
+}
+
 /* SCROLL REVEAL */
-const revealItems=document.querySelectorAll('.reveal');
-const revealObserver=new IntersectionObserver(entries=>{
- entries.forEach(entry=>{
-  if(entry.isIntersecting)entry.target.classList.add('visible');
-  if(entry.isIntersecting && entry.target===revealItems[revealItems.length-1]){
-   document.getElementById('surprise').classList.add('active');
-  }
- });
-},{threshold:.35});
+const revealItems=[...document.querySelectorAll('.reveal')];
 revealItems.forEach(el=>{
  el.innerHTML=el.getAttribute('data-en');
- revealObserver.observe(el);
 });
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting)entry.target.classList.add('visible');
+ });
+ const last=revealItems[revealItems.length-1];
+ if(last.classList.contains('visible')){
+  document.getElementById('surprise').classList.add('active');
+ }
+},{threshold:.25});
+revealItems.forEach(el=>observer.observe(el));
 
-/* STAGES */
+/* STAGE NAVIGATION */
 function showStage(id){
  const el=document.getElementById(id);
  el.classList.add('active');
- setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'center'}),80);
+ setTimeout(()=>{
+  el.scrollIntoView({behavior:'smooth',block:'center'});
+ },100);
 }
 document.getElementById('surpriseBtn').addEventListener('click',()=>{
- fireworks(9);
+ fireworks(12);
  showStage('giftStage');
 });
 
-/* GIFT: 10 QUICK TAPS */
+/* TEN QUICK TAPS */
 let taps=0;
-let resetTimer=null;
-const gift=document.getElementById('giftButton');
+let resetTimer;
+let giftUnlocked=false;
+const giftButton=document.getElementById('giftButton');
 const count=document.getElementById('count');
 const progress=document.getElementById('progress');
-const giftHelp=document.getElementById('giftHelp');
+const toast=document.getElementById('toast');
 
-function updateGiftText(){
- giftHelp.textContent=language==='en'
- ?'Tap quickly! The gift is almost open!'
- :'Toque rápido! O presente está quase abrindo!';
+function updateGiftHelp(){
+ document.getElementById('giftHelp').textContent=language==='en'
+ ?'Keep tapping quickly. Don’t stop now!'
+ :'Continue tocando rápido. Não pare agora!';
 }
 function resetGift(){
+ if(giftUnlocked)return;
  taps=0;
  count.textContent='0';
  progress.style.width='0%';
- gift.style.transform='';
- document.getElementById('toast').textContent=
- language==='en'?'Keep tapping quickly!':'Continue tocando rapidamente!';
+ toast.textContent=language==='en'
+ ?'Too slow! Let’s try again.'
+ :'Muito devagar! Vamos tentar de novo.';
 }
-gift.addEventListener('click',()=>{
+giftButton.addEventListener('click',()=>{
+ if(giftUnlocked)return;
  clearTimeout(resetTimer);
  taps++;
  count.textContent=taps;
  progress.style.width=(taps*10)+'%';
- gift.classList.remove('shake');
- void gift.offsetWidth;
- gift.classList.add('shake');
- gift.style.transform='scale('+(1+taps*.025)+')';
+ giftButton.classList.remove('shake');
+ void giftButton.offsetWidth;
+ giftButton.classList.add('shake');
  if(taps<10){
-  document.getElementById('toast').textContent=
-  language==='en'?'Almost there...':'Está quase...';
-  resetTimer=setTimeout(resetGift,1800);
+  toast.textContent=language==='en'
+   ?'Almost there... '+(10-taps)+' more!'
+   :'Está quase... faltam '+(10-taps)+'!';
+  resetTimer=setTimeout(resetGift,1600);
  }else{
+  giftUnlocked=true;
   clearTimeout(resetTimer);
-  gift.textContent='✨';
-  fireworks(18);
+  giftButton.classList.add('open');
+  toast.textContent=language==='en'?'THE GIFT IS OPENING!':'O PRESENTE ESTÁ ABRINDO!';
+  document.getElementById('flash').classList.add('flash');
+  fireworks(24);
   setTimeout(()=>{
+   fireworks(18);
    showStage('reward');
+  },1000);
+  setTimeout(()=>{
    showStage('connect');
-   fireworks(12);
-  },700);
+  },2600);
  }
 });
 
@@ -363,29 +531,33 @@ gift.addEventListener('click',()=>{
 const canvas=document.getElementById('fireworks');
 const ctx=canvas.getContext('2d');
 let particles=[];
-function resize(){
- canvas.width=innerWidth*devicePixelRatio;
- canvas.height=innerHeight*devicePixelRatio;
- ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+let animationFrame;
+function resizeCanvas(){
+ const dpr=Math.min(window.devicePixelRatio||1,2);
+ canvas.width=innerWidth*dpr;
+ canvas.height=innerHeight*dpr;
+ ctx.setTransform(dpr,0,0,dpr,0,0);
 }
-resize();
-window.addEventListener('resize',resize);
+resizeCanvas();
+window.addEventListener('resize',resizeCanvas);
 
-function fireworks(amount=7){
- const colors=['#d9b477','#a91f2b','#ffffff','#e13a43','#f1d5a0'];
+function fireworks(amount=8){
+ const colors=['#d9b477','#b51f2d','#ffffff','#ed3545','#f1d5a0'];
  for(let j=0;j<amount;j++){
-  const x=innerWidth*(.12+Math.random()*.76);
-  const y=innerHeight*(.12+Math.random()*.55);
-  for(let i=0;i<65;i++){
+  const x=innerWidth*(.08+Math.random()*.84);
+  const y=innerHeight*(.08+Math.random()*.58);
+  const quantity=65+Math.floor(Math.random()*35);
+  for(let i=0;i<quantity;i++){
    const angle=Math.random()*Math.PI*2;
-   const speed=1.5+Math.random()*5;
+   const speed=1.2+Math.random()*5.8;
    particles.push({
     x,y,
     vx:Math.cos(angle)*speed,
     vy:Math.sin(angle)*speed,
     life:1,
+    decay:.008+Math.random()*.008,
     color:colors[Math.floor(Math.random()*colors.length)],
-    size:1+Math.random()*2
+    size:1+Math.random()*2.3
    });
   }
  }
@@ -394,19 +566,27 @@ function animate(){
  ctx.clearRect(0,0,innerWidth,innerHeight);
  particles=particles.filter(p=>p.life>0);
  particles.forEach(p=>{
-  p.x+=p.vx;p.y+=p.vy;
-  p.vy+=.025;p.vx*=.99;p.life-=.012;
+  p.x+=p.vx;
+  p.y+=p.vy;
+  p.vy+=.025;
+  p.vx*=.992;
+  p.life-=p.decay;
   ctx.globalAlpha=Math.max(0,p.life);
   ctx.fillStyle=p.color;
+  ctx.shadowBlur=9;
+  ctx.shadowColor=p.color;
   ctx.beginPath();
   ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
   ctx.fill();
  });
  ctx.globalAlpha=1;
- requestAnimationFrame(animate);
+ ctx.shadowBlur=0;
+ animationFrame=requestAnimationFrame(animate);
 }
 animate();
+
+/* SMALL CELEBRATION AT ARRIVAL */
+setTimeout(()=>fireworks(4),1200);
 </script>
 </body>
 </html>
-
